@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /feed/
+Allow: /assets/
 Disallow: /

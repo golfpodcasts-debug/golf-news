@@ -1,0 +1,26 @@
+{
+ "montserrat-400": {
+  "family": "Montserrat",
+  "weight": 400,
+  "bytes": 15700,
+  "fvar": false
+ },
+ "montserrat-700": {
+  "family": "Montserrat",
+  "weight": 700,
+  "bytes": 15812,
+  "fvar": false
+ },
+ "dmsans-400": {
+  "family": "DM Sans",
+  "weight": 400,
+  "bytes": 12916,
+  "fvar": false
+ },
+ "dmsans-700": {
+  "family": "DM Sans",
+  "weight": 700,
+  "bytes": 13112,
+  "fvar": false
+ }
+}
