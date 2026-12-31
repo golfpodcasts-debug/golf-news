@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "built_at": "2026-12-31T00:39+00:00",
+ "golf_podcasts": 309,
+ "active_90d": 166,
+ "gpusa_network_channels": 38,
+ "independent": 271,
+ "independent_active_90d": 163,
+ "candidates_checked": 651,
+ "search_phrases": 84,
+ "discovery_complete": false,
+ "method": "Channels found by searching YouTube for golf podcast phrases (national, topic and all 50 states) plus our watch list, counted when most recent uploads are about golf, the channel is a podcast (YouTube podcast playlist, podcast in its name, or episode-style full uploads) and it has posted at least one full episode of 10 minutes or longer. Active = a full episode in the last 90 days."
+}
