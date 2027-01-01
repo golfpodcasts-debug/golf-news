@@ -1,9 +1,9 @@
 {
  "v": 1,
- "built_at": "2026-12-31T00:39+00:00",
+ "built_at": "2027-01-01T04:38+00:00",
  "window": [
-  "2026-12-24T00:39+00:00",
-  "2026-12-31T00:39+00:00"
+  "2026-12-25T04:38+00:00",
+  "2027-01-01T04:38+00:00"
  ],
  "label": "Top Golf Podcast Episodes This Week",
  "disclosure": "Eligible episodes ranked by YouTube view counts, among the golf podcast channels monitored by Golf Podcasts USA (not all of YouTube), with a maximum of two episodes per channel.",
@@ -12,19 +12,6 @@
  "top": [
   {
    "rank": 1,
-   "video_id": "LnYtcMNxHDM",
-   "url": "https://www.youtube.com/watch?v=LnYtcMNxHDM",
-   "title": "Driver Distance by Age: Where Do You Rank?",
-   "channel": "Hack It Out Golf",
-   "series": "Hack It Out Golf",
-   "published": "2026-12-24T18:00:17Z",
-   "duration_min": 37,
-   "views": 26476,
-   "gpusa": false,
-   "category": "podcast"
-  },
-  {
-   "rank": 2,
    "video_id": "QosaJK1ueXg",
    "url": "https://www.youtube.com/watch?v=QosaJK1ueXg",
    "title": "Our Year in Golf | NLU Pod, Ep 1245",
@@ -32,12 +19,12 @@
    "series": "No Laying Up - Golf Podcast",
    "published": "2026-12-28T06:40:01Z",
    "duration_min": 125,
-   "views": 21764,
+   "views": 23676,
    "gpusa": false,
    "category": "podcast"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "video_id": "aJvjtUFWbRw",
    "url": "https://www.youtube.com/watch?v=aJvjtUFWbRw",
    "title": "2027 Goals | Trap Draw, Ep 427",
@@ -45,12 +32,12 @@
    "series": "The TrapDraw Podcast",
    "published": "2026-12-30T10:00:14Z",
    "duration_min": 168,
-   "views": 9796,
+   "views": 21357,
    "gpusa": false,
    "category": "podcast"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "video_id": "u68lf2AhR_U",
    "url": "https://www.youtube.com/watch?v=u68lf2AhR_U",
    "title": "Golf's 8 Most Expensive Habits (None Are Your Swing) - Ep. 54",
@@ -58,12 +45,12 @@
    "series": "The Podcast",
    "published": "2026-12-25T11:00:29Z",
    "duration_min": 31,
-   "views": 9606,
+   "views": 9781,
    "gpusa": false,
    "category": "podcast"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "video_id": "w0n4uoaZNwg",
    "url": "https://www.youtube.com/watch?v=w0n4uoaZNwg",
    "title": "Ranking The Best Golf Clubs of 2026 (Full Bag)",
@@ -71,12 +58,12 @@
    "series": "Kick Point: The Golf Gear Show",
    "published": "2026-12-26T16:00:23Z",
    "duration_min": 62,
-   "views": 7620,
+   "views": 8171,
    "gpusa": false,
    "category": "podcast"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "video_id": "lgCcEST0uRM",
    "url": "https://www.youtube.com/watch?v=lgCcEST0uRM",
    "title": "How Often Do Golfers 3-Putt From 10 Feet? The Data Might Shock You",
@@ -84,25 +71,25 @@
    "series": "Hack It Out Golf",
    "published": "2026-12-26T18:00:10Z",
    "duration_min": 14,
-   "views": 2800,
+   "views": 2884,
+   "gpusa": false,
+   "category": "podcast"
+  },
+  {
+   "rank": 6,
+   "video_id": "i6x4iSNWXxU",
+   "url": "https://www.youtube.com/watch?v=i6x4iSNWXxU",
+   "title": "8 Handicap to SCRATCH in 12 Months? The Brutal Truth",
+   "channel": "Hack It Out Golf",
+   "series": "Hack It Out Golf",
+   "published": "2026-12-28T18:00:36Z",
+   "duration_min": 33,
+   "views": 2296,
    "gpusa": false,
    "category": "podcast"
   },
   {
    "rank": 7,
-   "video_id": "TtQdBBsB6zc",
-   "url": "https://www.youtube.com/watch?v=TtQdBBsB6zc",
-   "title": "I'm Paying A Man To Bend My Wedges",
-   "channel": "Golf Is Ruining My Life",
-   "series": "FULL EPISODES",
-   "published": "2026-12-29T12:33:23Z",
-   "duration_min": 29,
-   "views": 601,
-   "gpusa": false,
-   "category": "podcast"
-  },
-  {
-   "rank": 8,
    "video_id": "xDFFNUna9So",
    "url": "https://www.youtube.com/watch?v=xDFFNUna9So",
    "title": "Your Golf - Christmas Bonus Pod",
@@ -110,7 +97,20 @@
    "series": "Your Golf Podcast",
    "published": "2026-12-30T06:30:17Z",
    "duration_min": 11,
-   "views": 550,
+   "views": 720,
+   "gpusa": false,
+   "category": "podcast"
+  },
+  {
+   "rank": 8,
+   "video_id": "TtQdBBsB6zc",
+   "url": "https://www.youtube.com/watch?v=TtQdBBsB6zc",
+   "title": "I'm Paying A Man To Bend My Wedges",
+   "channel": "Golf Is Ruining My Life",
+   "series": "FULL EPISODES",
+   "published": "2026-12-29T12:33:23Z",
+   "duration_min": 29,
+   "views": 697,
    "gpusa": false,
    "category": "podcast"
   },
@@ -123,25 +123,12 @@
    "series": "FULL EPISODES",
    "published": "2026-12-25T10:19:13Z",
    "duration_min": 20,
-   "views": 534,
+   "views": 546,
    "gpusa": false,
    "category": "podcast"
   },
   {
    "rank": 10,
-   "video_id": "5QeNwf0maZg",
-   "url": "https://www.youtube.com/watch?v=5QeNwf0maZg",
-   "title": "How We Got Better at Golf in 2026 | Season 2 Finale, Part 1",
-   "channel": "How Low Can You Go? | Golf Podcast",
-   "series": "Podcast Episodes",
-   "published": "2026-12-24T13:56:57Z",
-   "duration_min": 41,
-   "views": 181,
-   "gpusa": false,
-   "category": "podcast"
-  },
-  {
-   "rank": 11,
    "video_id": "zv_f1E4h8Tc",
    "url": "https://www.youtube.com/watch?v=zv_f1E4h8Tc",
    "title": "TGL Returns, Christmas Stories, and Major Changes For College Sports",
@@ -149,12 +136,12 @@
    "series": "Please Let Us Golf, The Podcast",
    "published": "2026-12-29T13:00:25Z",
    "duration_min": 61,
-   "views": 67,
+   "views": 78,
    "gpusa": false,
    "category": "podcast"
   },
   {
-   "rank": 12,
+   "rank": 11,
    "video_id": "4JYE7UAswpM",
    "url": "https://www.youtube.com/watch?v=4JYE7UAswpM",
    "title": "Flag Seeker: Driving Range Technology with Barbara Jewell | Road to the PGA Show Ep. 8",
@@ -162,12 +149,12 @@
    "series": "Road to the PGA Show",
    "published": "2026-12-28T11:38:37Z",
    "duration_min": 22,
-   "views": 55,
+   "views": 58,
    "gpusa": true,
    "category": "podcast"
   },
   {
-   "rank": 13,
+   "rank": 12,
    "video_id": "LoslWJS5O6Y",
    "url": "https://www.youtube.com/watch?v=LoslWJS5O6Y",
    "title": "ParFax AI: What Are Your Golf Clubs Worth? | Aaron Eisman | Road to the PGA Show Ep. 7",
@@ -175,12 +162,12 @@
    "series": "Road to the PGA Show",
    "published": "2026-12-28T11:14:28Z",
    "duration_min": 17,
-   "views": 51,
+   "views": 55,
    "gpusa": true,
    "category": "podcast"
   },
   {
-   "rank": 14,
+   "rank": 13,
    "video_id": "BBeQSIrM4_E",
    "url": "https://www.youtube.com/watch?v=BBeQSIrM4_E",
    "title": "What Winning a World Cup Actually Feels Like  Katy Daly McLean",
@@ -188,7 +175,20 @@
    "series": "Live Recordings",
    "published": "2026-12-28T16:00:00Z",
    "duration_min": 57,
-   "views": 21,
+   "views": 26,
+   "gpusa": false,
+   "category": "podcast"
+  },
+  {
+   "rank": 14,
+   "video_id": "KXA8-PXM09k",
+   "url": "https://www.youtube.com/watch?v=KXA8-PXM09k",
+   "title": "#62 - Soboba Springs Q School",
+   "channel": "Golf in the Cosmos",
+   "series": "Golf in the Cosmos",
+   "published": "2026-12-31T16:21:13Z",
+   "duration_min": 29,
+   "views": 1,
    "gpusa": false,
    "category": "podcast"
   }

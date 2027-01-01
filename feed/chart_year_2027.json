@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "kind": "year",
+ "built_at": "2027-01-01T04:38+00:00",
+ "label": "Top 100 Golf Podcast Episodes of 2027",
+ "window": [
+  "2027-01-01T00:00:00+00:00",
+  "2027-01-01T04:38+00:00"
+ ],
+ "eligible_count": 0,
+ "items": [],
+ "year": 2027,
+ "per_channel_max": 5,
+ "disclosure": "Eligible full episodes (10 minutes or longer) ranked by YouTube view counts, among the golf podcast channels monitored by Golf Podcasts USA (not all of YouTube).",
+ "shows": []
+}
