@@ -82,7 +82,7 @@ def build(raw, cfg, now, get_page):
         events.append({"slug": slug, "url": "https://luma.com/" + slug, "title": o.get("title") or name, "luma_title": name, "summary": summary,
                        "start": start.isoformat(), "end": end.isoformat(), "date_pt": p.strftime("%Y-%m-%d"), "day": p.day, "month": p.strftime("%b"),
                        "month_year": p.strftime("%b %Y"), "weekday": p.strftime("%A"), "date_label": f"{p.strftime('%a, %b')} {p.day}",
-                       "start_pt": " ".join(clock(p)) + " PT", "time_label": f"{span(start, end, PT, 'PT')} ({span(start, end, ET, 'ET')})", "where": where})
+                       "start_pt": " ".join(clock(p)) + " PT", "start_et": " ".join(clock(start.astimezone(ET))) + " ET", "banner_title": o.get("banner_title") or o.get("title") or name, "time_label": f"{span(start, end, PT, 'PT')} ({span(start, end, ET, 'ET')})", "where": where})
     events.sort(key=lambda x: x["start"])
     slugs = [x["slug"] for x in events]
     pick = cfg.get("featured") if cfg.get("featured") in slugs else (slugs[0] if slugs else None)

@@ -20,6 +20,8 @@
    "weekday": "Friday",
    "date_label": "Fri, Jan 15",
    "start_pt": "9 AM PT",
+   "start_et": "12 PM ET",
+   "banner_title": "Women Connect: Women in Golf, Live",
    "time_label": "9–10 AM PT (12–1 PM ET)",
    "where": "Online"
   },
@@ -38,6 +40,8 @@
    "weekday": "Friday",
    "date_label": "Fri, Jan 22",
    "start_pt": "1:30 PM PT",
+   "start_et": "4:30 PM ET",
+   "banner_title": "2027 PGA Show: Preflight Check-In",
    "time_label": "1:30–3 PM PT (4:30–6 PM ET)",
    "where": "Online"
   },
@@ -56,6 +60,8 @@
    "weekday": "Thursday",
    "date_label": "Thu, Jan 28",
    "start_pt": "10:30 AM PT",
+   "start_et": "1:30 PM ET",
+   "banner_title": "LIVE from the PGA Show Radio Booth",
    "time_label": "10:30–11:30 AM PT (1:30–2:30 PM ET)",
    "where": "Online"
   },
@@ -74,6 +80,8 @@
    "weekday": "Friday",
    "date_label": "Fri, Jan 29",
    "start_pt": "5:30 AM PT",
+   "start_et": "8:30 AM ET",
+   "banner_title": "2027 PGA Show: The After Party",
    "time_label": "5:30–6 AM PT (8:30–9 AM ET)",
    "where": "Online"
   },
@@ -92,6 +100,8 @@
    "weekday": "Tuesday",
    "date_label": "Tue, Feb 2",
    "start_pt": "12 PM PT",
+   "start_et": "3 PM ET",
+   "banner_title": "2027 PGA Show: The Homecoming",
    "time_label": "12–1 PM PT (3–4 PM ET)",
    "where": "Online"
   },
@@ -110,6 +120,8 @@
    "weekday": "Sunday",
    "date_label": "Sun, Apr 11",
    "start_pt": "2 PM PT",
+   "start_et": "5 PM ET",
+   "banner_title": "Masters Watch Party",
    "time_label": "2–4 PM PT (5–7 PM ET)",
    "where": "Online"
   },
@@ -128,6 +140,8 @@
    "weekday": "Sunday",
    "date_label": "Sun, May 23",
    "start_pt": "2 PM PT",
+   "start_et": "5 PM ET",
+   "banner_title": "PGA Championship Watch Party",
    "time_label": "2–4 PM PT (5–7 PM ET)",
    "where": "Online"
   },
@@ -146,6 +160,8 @@
    "weekday": "Sunday",
    "date_label": "Sun, Jun 20",
    "start_pt": "5 PM PT",
+   "start_et": "8 PM ET",
+   "banner_title": "U.S. Open Watch Party",
    "time_label": "5–7 PM PT (8–10 PM ET)",
    "where": "Online"
   },
@@ -164,6 +180,8 @@
    "weekday": "Sunday",
    "date_label": "Sun, Jul 18",
    "start_pt": "10 PM PT",
+   "start_et": "1 AM ET",
+   "banner_title": "Open Championship Watch Party",
    "time_label": "10 PM–12 AM PT (1–3 AM ET)",
    "where": "Online"
   },
@@ -182,9 +200,11 @@
    "weekday": "Sunday",
    "date_label": "Sun, Sep 19",
    "start_pt": "7 AM PT",
+   "start_et": "10 AM ET",
+   "banner_title": "Ryder Cup Watch Party",
    "time_label": "7–9 AM PT (10 AM–12 PM ET)",
    "where": "Online"
   }
  ],
- "changed_at": "2027-01-01T08:00:28+00:00"
+ "changed_at": "2027-01-01T08:04:24+00:00"
 }

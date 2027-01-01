@@ -6,10 +6,31 @@
  "hide_if": "ai media os|ai content|venture",
  "hide": [],
  "overrides": {
-  "iy5fwrx1": {"title": "Masters Watch Party", "summary": "The last two hours of Sunday's final round, with a live leaderboard powered by Majors Challenge."},
-  "aofny0gi": {"title": "PGA Championship Watch Party", "summary": "The last two hours of Sunday's final round, with a live leaderboard powered by Majors Challenge."},
-  "4dk4krkc": {"title": "U.S. Open Watch Party", "summary": "The last two hours of Sunday's final round, with a live leaderboard powered by Majors Challenge."},
-  "2kly5f43": {"title": "Open Championship Watch Party", "summary": "The last two hours of Sunday's final round, with a live leaderboard powered by Majors Challenge."},
-  "vrw7c7x4": {"title": "Ryder Cup Watch Party", "summary": "Sunday singles, with a live leaderboard powered by Majors Challenge."}
+  "kdlexepn": {
+   "banner_title": "Women Connect: Women in Golf, Live"
+  },
+  "khbcctrp": {
+   "banner_title": "LIVE from the PGA Show Radio Booth"
+  },
+  "iy5fwrx1": {
+   "title": "Masters Watch Party",
+   "summary": "The last two hours of Sunday's final round, with a live leaderboard powered by Majors Challenge."
+  },
+  "aofny0gi": {
+   "title": "PGA Championship Watch Party",
+   "summary": "The last two hours of Sunday's final round, with a live leaderboard powered by Majors Challenge."
+  },
+  "4dk4krkc": {
+   "title": "U.S. Open Watch Party",
+   "summary": "The last two hours of Sunday's final round, with a live leaderboard powered by Majors Challenge."
+  },
+  "2kly5f43": {
+   "title": "Open Championship Watch Party",
+   "summary": "The last two hours of Sunday's final round, with a live leaderboard powered by Majors Challenge."
+  },
+  "vrw7c7x4": {
+   "title": "Ryder Cup Watch Party",
+   "summary": "Sunday singles, with a live leaderboard powered by Majors Challenge."
+  }
  }
 }
