@@ -1,11 +1,11 @@
 {
  "v": 1,
  "kind": "shows",
- "built_at": "2027-01-01T04:38+00:00",
+ "built_at": "2027-01-02T00:38+00:00",
  "label": "Top Golf Podcasts: Shows Ranked by Views in the Last 30 Days",
  "window": [
-  "2026-12-02T04:38+00:00",
-  "2027-01-01T04:38+00:00"
+  "2026-12-03T00:38+00:00",
+  "2027-01-02T00:38+00:00"
  ],
  "eligible_count": 39,
  "items": [
@@ -16,13 +16,13 @@
    "subscribers": 267000,
    "gpusa": false,
    "category": "podcast",
-   "views": 348153,
+   "views": 348885,
    "episodes": 4,
    "top_episode": {
     "video_id": "k2lrPcZAWNs",
     "url": "https://www.youtube.com/watch?v=k2lrPcZAWNs",
     "title": "Bob Does Sports & Rick Shiels tell all about the Internet Invitational!",
-    "views": 263278,
+    "views": 263432,
     "published": "2026-12-08T10:52:04Z"
    },
    "rank": 1
@@ -34,13 +34,13 @@
    "subscribers": 52100,
    "gpusa": false,
    "category": "podcast",
-   "views": 285223,
+   "views": 285587,
    "episodes": 6,
    "top_episode": {
     "video_id": "EO5L5e4BhxU",
     "url": "https://www.youtube.com/watch?v=EO5L5e4BhxU",
     "title": "RORY MCILROY IS DISAPPEARING FROM GOLF?? | Fore Play Episode 921",
-    "views": 70676,
+    "views": 70752,
     "published": "2026-12-10T11:00:16Z"
    },
    "rank": 2
@@ -52,13 +52,13 @@
    "subscribers": 32100,
    "gpusa": false,
    "category": "podcast",
-   "views": 201926,
+   "views": 207249,
    "episodes": 11,
    "top_episode": {
     "video_id": "UG4FqAxNdHY",
     "url": "https://www.youtube.com/watch?v=UG4FqAxNdHY",
     "title": "We Drafted the Best Golf Courses in the World | NLU Pod, Ep 1241",
-    "views": 34477,
+    "views": 34552,
     "published": "2026-12-09T03:22:01Z"
    },
    "rank": 3
@@ -67,16 +67,16 @@
    "channel_id": "UChGlSdzuNswy6yZF8ITq5UQ",
    "name": "The Big Swing With Jimmy Roberts",
    "url": "https://www.youtube.com/channel/UChGlSdzuNswy6yZF8ITq5UQ",
-   "subscribers": 11900,
+   "subscribers": 12000,
    "gpusa": false,
    "category": "podcast",
-   "views": 78413,
+   "views": 78453,
    "episodes": 3,
    "top_episode": {
     "video_id": "8J1aKff07rs",
     "url": "https://www.youtube.com/watch?v=8J1aKff07rs",
     "title": "How Tiger Woods and Rory McIlroy Built TGL for Prime Time",
-    "views": 27953,
+    "views": 27962,
     "published": "2026-12-08T23:00:18Z"
    },
    "rank": 4
@@ -88,13 +88,13 @@
    "subscribers": 3810,
    "gpusa": false,
    "category": "podcast",
-   "views": 67241,
+   "views": 67595,
    "episodes": 8,
    "top_episode": {
     "video_id": "HG3dKviDMvA",
     "url": "https://www.youtube.com/watch?v=HG3dKviDMvA",
     "title": "The 2026 Year in Review, Part 4: Rory McIlroy wins the Masters (again!) & some other things",
-    "views": 12927,
+    "views": 12970,
     "published": "2026-12-09T02:30:08Z"
    },
    "rank": 5
@@ -103,16 +103,16 @@
    "channel_id": "UCZ-m2cA3sdaOsFSLe1R_PLA",
    "name": "Hack It Out Golf",
    "url": "https://www.youtube.com/channel/UCZ-m2cA3sdaOsFSLe1R_PLA",
-   "subscribers": 856,
+   "subscribers": 884,
    "gpusa": false,
    "category": "podcast",
-   "views": 55233,
+   "views": 58539,
    "episodes": 10,
    "top_episode": {
     "video_id": "LnYtcMNxHDM",
     "url": "https://www.youtube.com/watch?v=LnYtcMNxHDM",
     "title": "Driver Distance by Age: Where Do You Rank?",
-    "views": 28088,
+    "views": 29322,
     "published": "2026-12-24T18:00:17Z"
    },
    "rank": 6
@@ -124,13 +124,13 @@
    "subscribers": 1680,
    "gpusa": false,
    "category": "podcast",
-   "views": 41123,
-   "episodes": 4,
+   "views": 43446,
+   "episodes": 5,
    "top_episode": {
     "video_id": "CuIZiBPb5kM",
     "url": "https://www.youtube.com/watch?v=CuIZiBPb5kM",
     "title": "What Counts as a Good Golfer? We Checked the Data - Ep. 53",
-    "views": 27283,
+    "views": 27857,
     "published": "2026-12-18T11:00:30Z"
    },
    "rank": 7
@@ -142,13 +142,13 @@
    "subscribers": 6210,
    "gpusa": false,
    "category": "podcast",
-   "views": 35244,
-   "episodes": 4,
+   "views": 37784,
+   "episodes": 5,
    "top_episode": {
     "video_id": "5-JvPmtP3DA",
     "url": "https://www.youtube.com/watch?v=5-JvPmtP3DA",
     "title": "New Affordable Clubs vs. Used Big Brands: What’s Best?",
-    "views": 10548,
+    "views": 10561,
     "published": "2026-12-04T16:00:06Z"
    },
    "rank": 8
@@ -160,13 +160,13 @@
    "subscribers": 42000,
    "gpusa": false,
    "category": "podcast",
-   "views": 34667,
+   "views": 34717,
    "episodes": 1,
    "top_episode": {
     "video_id": "u5lQ7nELrF4",
     "url": "https://www.youtube.com/watch?v=u5lQ7nELrF4",
     "title": "What Is Playing In A DP World Tour Event Like?! *Q&A* | Rough Cut Golf Podcast 206",
-    "views": 34667,
+    "views": 34717,
     "published": "2026-12-15T08:00:33Z"
    },
    "rank": 9
@@ -178,14 +178,14 @@
    "subscribers": 10800,
    "gpusa": false,
    "category": "podcast",
-   "views": 29369,
-   "episodes": 6,
+   "views": 19829,
+   "episodes": 5,
    "top_episode": {
-    "video_id": "bDYg-rhTxeY",
-    "url": "https://www.youtube.com/watch?v=bDYg-rhTxeY",
-    "title": "Cameron Smith Wants Back on the PGA Tour, and It Won't Be Easy",
-    "views": 9550,
-    "published": "2026-12-02T20:00:01Z"
+    "video_id": "1v-PHEHO12o",
+    "url": "https://www.youtube.com/watch?v=1v-PHEHO12o",
+    "title": "The PGA Tour Only Wants a Select Few Former LIV Players Back, and Cam Smith Is One of Them",
+    "views": 7986,
+    "published": "2026-12-09T20:00:03Z"
    },
    "rank": 10
   },
@@ -196,13 +196,13 @@
    "subscribers": 15000,
    "gpusa": false,
    "category": "podcast",
-   "views": 15096,
+   "views": 15146,
    "episodes": 2,
    "top_episode": {
     "video_id": "0SyE6Fm5h84",
     "url": "https://www.youtube.com/watch?v=0SyE6Fm5h84",
     "title": "Dottie Pepper talks her World Golf Hall of Fame selection and covering Rory's Grand Slam victory",
-    "views": 7925,
+    "views": 7965,
     "published": "2026-12-15T22:00:07Z"
    },
    "rank": 11
@@ -214,13 +214,13 @@
    "subscribers": 89000,
    "gpusa": false,
    "category": "podcast",
-   "views": 14838,
+   "views": 14960,
    "episodes": 3,
    "top_episode": {
     "video_id": "aMQbtO3fbhY",
     "url": "https://www.youtube.com/watch?v=aMQbtO3fbhY",
     "title": "Big Thoughts on Golf (Part 2!): Australian Open's Future & 2027 Majors | The Fried Egg Golf Podcast",
-    "views": 5719,
+    "views": 5723,
     "published": "2026-12-09T12:00:23Z"
    },
    "rank": 12
@@ -232,13 +232,13 @@
    "subscribers": 16800,
    "gpusa": false,
    "category": "podcast",
-   "views": 14273,
+   "views": 14396,
    "episodes": 3,
    "top_episode": {
     "video_id": "0AjuWkhYIHU",
     "url": "https://www.youtube.com/watch?v=0AjuWkhYIHU",
     "title": "Dr. Luke Benoit: How to Make Swing Changes Stick (Without the Driving Range)",
-    "views": 9995,
+    "views": 10085,
     "published": "2026-12-03T19:00:31Z"
    },
    "rank": 13
@@ -250,34 +250,16 @@
    "subscribers": 13400,
    "gpusa": false,
    "category": "podcast",
-   "views": 11629,
+   "views": 11950,
    "episodes": 1,
    "top_episode": {
     "video_id": "B3c3hKcxkJI",
     "url": "https://www.youtube.com/watch?v=B3c3hKcxkJI",
     "title": "We Found the Perfect Golf Trip (And It's Not What We Expected)",
-    "views": 11629,
+    "views": 11950,
     "published": "2026-12-21T19:15:13Z"
    },
    "rank": 14
-  },
-  {
-   "channel_id": "UCeX5V5cu8pt9nuYJhPyqUHw",
-   "name": "Your Golf NCG",
-   "url": "https://www.youtube.com/channel/UCeX5V5cu8pt9nuYJhPyqUHw",
-   "subscribers": 58300,
-   "gpusa": false,
-   "category": "podcast",
-   "views": 8081,
-   "episodes": 5,
-   "top_episode": {
-    "video_id": "fANFiTPzmVM",
-    "url": "https://www.youtube.com/watch?v=fANFiTPzmVM",
-    "title": "What 500 Million Golf Shots REALLY Reveal About Your Game!!",
-    "views": 3196,
-    "published": "2026-12-02T06:30:15Z"
-   },
-   "rank": 15
   },
   {
    "channel_id": "UChsxzYDEVLJSzps7OsJqGWg",
@@ -286,14 +268,32 @@
    "subscribers": 4840,
    "gpusa": false,
    "category": "podcast",
-   "views": 6548,
+   "views": 6734,
    "episodes": 10,
    "top_episode": {
     "video_id": "IVFuthUyojg",
     "url": "https://www.youtube.com/watch?v=IVFuthUyojg",
     "title": "Is Golf In Big Trouble?",
-    "views": 940,
+    "views": 944,
     "published": "2026-12-21T11:58:14Z"
+   },
+   "rank": 15
+  },
+  {
+   "channel_id": "UCeX5V5cu8pt9nuYJhPyqUHw",
+   "name": "Your Golf NCG",
+   "url": "https://www.youtube.com/channel/UCeX5V5cu8pt9nuYJhPyqUHw",
+   "subscribers": 58300,
+   "gpusa": false,
+   "category": "podcast",
+   "views": 4964,
+   "episodes": 4,
+   "top_episode": {
+    "video_id": "z929aqQK4yE",
+    "url": "https://www.youtube.com/watch?v=z929aqQK4yE",
+    "title": "Are Winter Mats Ruining Your Game?",
+    "views": 1874,
+    "published": "2026-12-16T06:30:39Z"
    },
    "rank": 16
   },
@@ -304,34 +304,16 @@
    "subscribers": 5390,
    "gpusa": false,
    "category": "podcast",
-   "views": 4186,
+   "views": 4203,
    "episodes": 4,
    "top_episode": {
     "video_id": "3tr261-OJ7k",
     "url": "https://www.youtube.com/watch?v=3tr261-OJ7k",
     "title": "What Does It REALLY Take to Be a Top 10 Golfer in the World?",
-    "views": 1219,
+    "views": 1225,
     "published": "2026-12-15T14:43:13Z"
    },
    "rank": 17
-  },
-  {
-   "channel_id": "UCJHAGoxgUMyeJppjDQzDp1w",
-   "name": "Make Me Good At Golf",
-   "url": "https://www.youtube.com/channel/UCJHAGoxgUMyeJppjDQzDp1w",
-   "subscribers": 1600,
-   "gpusa": false,
-   "category": "podcast",
-   "views": 3498,
-   "episodes": 5,
-   "top_episode": {
-    "video_id": "J_E22JTqUpk",
-    "url": "https://www.youtube.com/watch?v=J_E22JTqUpk",
-    "title": "The Australian Open (Pro-AM) Review",
-    "views": 1452,
-    "published": "2026-12-07T19:00:23Z"
-   },
-   "rank": 18
   },
   {
    "channel_id": "UCsY_rdg5jd8-1HRYUCJaeEA",
@@ -340,14 +322,32 @@
    "subscribers": 1860,
    "gpusa": false,
    "category": "podcast",
-   "views": 3196,
+   "views": 3223,
    "episodes": 2,
    "top_episode": {
     "video_id": "lrYPMjeLX3k",
     "url": "https://www.youtube.com/watch?v=lrYPMjeLX3k",
     "title": "Modern Drivers",
-    "views": 1910,
+    "views": 1933,
     "published": "2026-12-17T20:00:09Z"
+   },
+   "rank": 18
+  },
+  {
+   "channel_id": "UCJHAGoxgUMyeJppjDQzDp1w",
+   "name": "Make Me Good At Golf",
+   "url": "https://www.youtube.com/channel/UCJHAGoxgUMyeJppjDQzDp1w",
+   "subscribers": 1600,
+   "gpusa": false,
+   "category": "podcast",
+   "views": 2798,
+   "episodes": 4,
+   "top_episode": {
+    "video_id": "J_E22JTqUpk",
+    "url": "https://www.youtube.com/watch?v=J_E22JTqUpk",
+    "title": "The Australian Open (Pro-AM) Review",
+    "views": 1453,
+    "published": "2026-12-07T19:00:23Z"
    },
    "rank": 19
   },
@@ -358,13 +358,13 @@
    "subscribers": 2360,
    "gpusa": false,
    "category": "podcast",
-   "views": 1632,
+   "views": 1641,
    "episodes": 3,
    "top_episode": {
     "video_id": "Gz5iNJ-f9pQ",
     "url": "https://www.youtube.com/watch?v=Gz5iNJ-f9pQ",
     "title": "Can an app change your golf swing? We test it out.",
-    "views": 701,
+    "views": 708,
     "published": "2026-12-06T21:23:58Z"
    },
    "rank": 20
@@ -373,16 +373,16 @@
    "channel_id": "UCjxjt316fcsV8YMZ0tOMtdg",
    "name": "Birdie Golf Club Podcast",
    "url": "https://www.youtube.com/channel/UCjxjt316fcsV8YMZ0tOMtdg",
-   "subscribers": 417,
+   "subscribers": 419,
    "gpusa": false,
    "category": "podcast",
-   "views": 1601,
+   "views": 1616,
    "episodes": 3,
    "top_episode": {
     "video_id": "jv1IXahOGEw",
     "url": "https://www.youtube.com/watch?v=jv1IXahOGEw",
     "title": "Is This Europe’s Ultimate Golf Holiday?",
-    "views": 1243,
+    "views": 1258,
     "published": "2026-12-07T18:00:27Z"
    },
    "rank": 21
@@ -412,7 +412,7 @@
    "subscribers": 1000,
    "gpusa": false,
    "category": "podcast",
-   "views": 1083,
+   "views": 1086,
    "episodes": 4,
    "top_episode": {
     "video_id": "BbP2GdcjIqQ",
@@ -430,7 +430,7 @@
    "subscribers": 253,
    "gpusa": false,
    "category": "podcast",
-   "views": 797,
+   "views": 798,
    "episodes": 74,
    "top_episode": {
     "video_id": "IEgV3Ay5Rv8",
@@ -448,7 +448,7 @@
    "subscribers": 9310,
    "gpusa": false,
    "category": "podcast",
-   "views": 659,
+   "views": 661,
    "episodes": 2,
    "top_episode": {
     "video_id": "1MWV3fgWiQA",
@@ -466,7 +466,7 @@
    "subscribers": 658,
    "gpusa": false,
    "category": "podcast",
-   "views": 657,
+   "views": 659,
    "episodes": 2,
    "top_episode": {
     "video_id": "kX4RxUfy9-Y",
@@ -484,13 +484,13 @@
    "subscribers": 483,
    "gpusa": false,
    "category": "podcast",
-   "views": 608,
+   "views": 609,
    "episodes": 5,
    "top_episode": {
     "video_id": "ACI_7dyP_SM",
     "url": "https://www.youtube.com/watch?v=ACI_7dyP_SM",
     "title": "Melanie Green Gets Real About Her LPGA Rookie Season.",
-    "views": 212,
+    "views": 213,
     "published": "2026-12-08T17:07:23Z"
    },
    "rank": 27
@@ -502,7 +502,7 @@
    "subscribers": 13400,
    "gpusa": false,
    "category": "podcast",
-   "views": 506,
+   "views": 513,
    "episodes": 4,
    "top_episode": {
     "video_id": "iWlDZ-LeZM8",
@@ -520,13 +520,13 @@
    "subscribers": 1730,
    "gpusa": false,
    "category": "podcast",
-   "views": 459,
+   "views": 460,
    "episodes": 1,
    "top_episode": {
     "video_id": "MzWnKq-Cv7Q",
     "url": "https://www.youtube.com/watch?v=MzWnKq-Cv7Q",
     "title": "Evan Thompson and his Experience at The Internet Invitational! | Ep. 175 | Fore Dads Podcast",
-    "views": 459,
+    "views": 460,
     "published": "2026-12-07T16:58:12Z"
    },
    "rank": 29
@@ -535,10 +535,10 @@
    "channel_id": "UCouVFgofhHS6wDuik_lH_LQ",
    "name": "Golf Podcasts USA",
    "url": "https://www.youtube.com/channel/UCouVFgofhHS6wDuik_lH_LQ",
-   "subscribers": 112,
+   "subscribers": 113,
    "gpusa": true,
    "category": "podcast",
-   "views": 451,
+   "views": 453,
    "episodes": 6,
    "top_episode": {
     "video_id": "nSqQ0oZXpSY",
@@ -556,7 +556,7 @@
    "subscribers": 62,
    "gpusa": false,
    "category": "podcast",
-   "views": 418,
+   "views": 419,
    "episodes": 6,
    "top_episode": {
     "video_id": "2sLAq9tHGvs",
@@ -571,10 +571,10 @@
    "channel_id": "UCVkE3DlYd7fXGrM_g4oTvYA",
    "name": "The Top 100 Courses In 10 Years Golf Podcast",
    "url": "https://www.youtube.com/channel/UCVkE3DlYd7fXGrM_g4oTvYA",
-   "subscribers": 262,
+   "subscribers": 263,
    "gpusa": false,
    "category": "podcast",
-   "views": 274,
+   "views": 275,
    "episodes": 4,
    "top_episode": {
     "video_id": "RBsMUGkRaXo",
@@ -664,13 +664,13 @@
    "subscribers": 40,
    "gpusa": false,
    "category": "podcast",
-   "views": 14,
+   "views": 16,
    "episodes": 1,
    "top_episode": {
     "video_id": "0V6xajxSe0k",
     "url": "https://www.youtube.com/watch?v=0V6xajxSe0k",
     "title": "The Turn",
-    "views": 14,
+    "views": 16,
     "published": "2026-12-23T01:42:23Z"
    },
    "rank": 37

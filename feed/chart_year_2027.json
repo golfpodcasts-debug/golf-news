@@ -1,16 +1,80 @@
 {
  "v": 1,
  "kind": "year",
- "built_at": "2027-01-01T04:38+00:00",
+ "built_at": "2027-01-02T00:38+00:00",
  "label": "Top 100 Golf Podcast Episodes of 2027",
  "window": [
   "2027-01-01T00:00:00+00:00",
-  "2027-01-01T04:38+00:00"
+  "2027-01-02T00:38+00:00"
  ],
- "eligible_count": 0,
- "items": [],
+ "eligible_count": 2,
+ "items": [
+  {
+   "video_id": "o_ET_YdcN8A",
+   "url": "https://www.youtube.com/watch?v=o_ET_YdcN8A",
+   "title": "Trottie Interview: Why He Left The Tour Truck To Build Something Better",
+   "channel": "Kick Point: The Golf Gear Show",
+   "series": "Kick Point: The Golf Gear Show",
+   "published": "2027-01-01T16:00:35Z",
+   "duration_min": 74,
+   "views": 2159,
+   "gpusa": false,
+   "category": "podcast",
+   "rank": 1
+  },
+  {
+   "video_id": "Mldjp3MmAUE",
+   "url": "https://www.youtube.com/watch?v=Mldjp3MmAUE",
+   "title": "Every Handicap's One Goal for 2027: 20 to Scratch - Ep. 55",
+   "channel": "Play Ready Golf Podcast",
+   "series": "The Podcast",
+   "published": "2027-01-01T11:00:15Z",
+   "duration_min": 40,
+   "views": 1567,
+   "gpusa": false,
+   "category": "podcast",
+   "rank": 2
+  }
+ ],
  "year": 2027,
  "per_channel_max": 5,
  "disclosure": "Eligible full episodes (10 minutes or longer) ranked by YouTube view counts, among the golf podcast channels monitored by Golf Podcasts USA (not all of YouTube).",
- "shows": []
+ "shows": [
+  {
+   "channel_id": "UCfBlWkJRocpVhXLjZry1p_A",
+   "name": "Kick Point: The Golf Gear Show",
+   "url": "https://www.youtube.com/channel/UCfBlWkJRocpVhXLjZry1p_A",
+   "subscribers": 6210,
+   "gpusa": false,
+   "category": "podcast",
+   "views": 2159,
+   "episodes": 1,
+   "top_episode": {
+    "video_id": "o_ET_YdcN8A",
+    "url": "https://www.youtube.com/watch?v=o_ET_YdcN8A",
+    "title": "Trottie Interview: Why He Left The Tour Truck To Build Something Better",
+    "views": 2159,
+    "published": "2027-01-01T16:00:35Z"
+   },
+   "rank": 1
+  },
+  {
+   "channel_id": "UCHG2tYIOB1oaMJ43SyrBvQA",
+   "name": "Play Ready Golf Podcast",
+   "url": "https://www.youtube.com/channel/UCHG2tYIOB1oaMJ43SyrBvQA",
+   "subscribers": 1680,
+   "gpusa": false,
+   "category": "podcast",
+   "views": 1567,
+   "episodes": 1,
+   "top_episode": {
+    "video_id": "Mldjp3MmAUE",
+    "url": "https://www.youtube.com/watch?v=Mldjp3MmAUE",
+    "title": "Every Handicap's One Goal for 2027: 20 to Scratch - Ep. 55",
+    "views": 1567,
+    "published": "2027-01-01T11:00:15Z"
+   },
+   "rank": 2
+  }
+ ]
 }

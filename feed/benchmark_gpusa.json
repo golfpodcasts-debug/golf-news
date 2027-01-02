@@ -1,30 +1,30 @@
 {
  "v": 1,
- "built": "2027-01-01T20:09+00:00",
+ "built": "2027-01-02T00:34+00:00",
  "channels_ranked": 1035,
  "network": {
   "channels": 62,
-  "views": 61218,
-  "subscribers": 202,
-  "videos": 881,
+  "views": 61691,
+  "subscribers": 203,
+  "videos": 910,
   "rank_views_if_one_channel": 611,
   "rank_subscribers_if_one_channel": 592,
-  "rank_videos_if_one_channel": 123
+  "rank_videos_if_one_channel": 122
  },
  "median": {
-  "views": 168929,
-  "subscribers": 497,
+  "views": 169047,
+  "subscribers": 496,
   "videos": 84
  },
  "gpusa": [
   {
    "channel_id": "UCouVFgofhHS6wDuik_lH_LQ",
    "name": "Golf Podcasts USA",
-   "views": 24919,
-   "subscribers": 112,
+   "views": 25042,
+   "subscribers": 113,
    "videos": 378,
    "rank_views": 683,
-   "rank_subscribers": 652,
+   "rank_subscribers": 651,
    "rank_videos": 268,
    "gain_30d": null,
    "rank_gain_30d": null,
@@ -42,11 +42,11 @@
   {
    "channel_id": "UCZLaW8tGl-Qqg-pUNR-W6jQ",
    "name": "Washington Golf Podcast",
-   "views": 5208,
+   "views": 5220,
    "subscribers": 13,
    "videos": 47,
-   "rank_views": 780,
-   "rank_subscribers": 808,
+   "rank_views": 781,
+   "rank_subscribers": 809,
    "rank_videos": 608,
    "gain_30d": null,
    "rank_gain_30d": null,
@@ -64,40 +64,40 @@
   {
    "channel_id": "UCFJTCTqDyA6H4e2mpLanpfQ",
    "name": "Scottsdale Golf Podcast",
-   "views": 2325,
+   "views": 2329,
    "subscribers": 0,
    "videos": 15,
-   "rank_views": 825,
-   "rank_subscribers": 965,
+   "rank_views": 830,
+   "rank_subscribers": 966,
    "rank_videos": 773,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "GLV Golf",
-    "Bucket Golf Highlights",
-    "Australian Golf Passport"
+    "Australian Golf Passport",
+    "In the Woods | Golf tips",
+    "Cyberdine Golf"
    ],
    "below": [
-    "In the Woods | Golf tips",
-    "Cyberdine Golf",
-    "Reading the Green"
+    "Reading the Green",
+    "My Golf Challenge",
+    "Golf Trick shots"
    ]
   },
   {
    "channel_id": "UC6A4Ajew-Kf5KgOz4FLcPBA",
    "name": "Texas Golf Podcast",
-   "views": 2077,
+   "views": 2088,
    "subscribers": 4,
    "videos": 19,
-   "rank_views": 833,
+   "rank_views": 835,
    "rank_subscribers": 873,
    "rank_videos": 742,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "My Golf Challenge",
     "Golf Trick shots",
-    "bucket golf trick shots",
-    "Bob Plays Golf"
+    "bucket golf trick shots"
    ],
    "below": [
     "Only One Shot Golf Podcast",
@@ -108,104 +108,104 @@
   {
    "channel_id": "UCchtLZbCIcc2twKdhjKJyLw",
    "name": "Big Money Golf",
-   "views": 1967,
+   "views": 1969,
    "subscribers": 5,
    "videos": 58,
-   "rank_views": 839,
-   "rank_subscribers": 859,
+   "rank_views": 842,
+   "rank_subscribers": 860,
    "rank_videos": 572,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Greenside Golf Review",
     "UGA Women's Golf",
+    "Golfer Types at the Golf Course",
     "Golf Trickshots"
    ],
    "below": [
+    "Titans of Golf",
     "Twilight 9",
-    "Ari’s trickshots",
     "Swingers Golf"
    ]
   },
   {
    "channel_id": "UCj_0EvP2UqLnfVCJzPnU0dA",
    "name": "Colorado Golf Podcast",
-   "views": 1527,
+   "views": 1539,
    "subscribers": 5,
    "videos": 13,
-   "rank_views": 848,
-   "rank_subscribers": 857,
-   "rank_videos": 788,
+   "rank_views": 850,
+   "rank_subscribers": 858,
+   "rank_videos": 789,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Shotto Golf",
+    "In The Rough Golf Show",
     "Sneakygolf",
     "GolfTrickShots"
    ],
    "below": [
+    "Desk to Divot | Golf",
     "APGA ",
-    "Fat Golf Club",
-    "Golf Loons"
+    "Fat Golf Club"
    ]
   },
   {
    "channel_id": "UCIhb2jxREAb4hMoRwq_y_2g",
    "name": "Virginia Golf",
-   "views": 1369,
+   "views": 1371,
    "subscribers": 4,
    "videos": 8,
-   "rank_views": 852,
+   "rank_views": 856,
    "rank_subscribers": 872,
-   "rank_videos": 841,
+   "rank_videos": 844,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "APGA ",
     "Fat Golf Club",
+    "Golf Parameters",
     "Golf Loons"
    ],
    "below": [
+    "Florida Golf Podcast",
     "SamPlays Golf",
-    "Women Who Golf | Tuscany Williams",
-    "Florida Golf Podcast"
+    "Women Who Golf | Tuscany Williams"
    ]
   },
   {
    "channel_id": "UCKbJBCMt-E3Md4SxBNaCZDQ",
    "name": "Florida Golf Podcast",
-   "views": 1307,
+   "views": 1322,
    "subscribers": 6,
    "videos": 28,
-   "rank_views": 855,
+   "rank_views": 857,
    "rank_subscribers": 851,
-   "rank_videos": 681,
+   "rank_videos": 682,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Virginia Golf",
-    "SamPlays Golf",
-    "Women Who Golf | Tuscany Williams"
+    "Golf Parameters",
+    "Golf Loons",
+    "Virginia Golf"
    ],
    "below": [
-    "Titans of Golf",
-    "Venta Golf",
+    "SamPlays Golf",
+    "Women Who Golf | Tuscany Williams",
     "Golf Business Review"
    ]
   },
   {
    "channel_id": "UCMw8yJFX9N2iZgsuyylQgiA",
    "name": "Arizona Golf Podcast",
-   "views": 1075,
+   "views": 1083,
    "subscribers": 3,
    "videos": 19,
-   "rank_views": 864,
-   "rank_subscribers": 882,
+   "rank_views": 865,
+   "rank_subscribers": 881,
    "rank_videos": 740,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Desk to Divot | Golf",
+    "Golf Trick Shots with Neuy!!",
     "Arizona Women's Golf",
     "Golf Reviews Guide"
    ],
@@ -218,11 +218,11 @@
   {
    "channel_id": "UC6Rw3ItJkmA9YlWYuV2lEcQ",
    "name": "Las Vegas Golf Podcast",
-   "views": 1002,
+   "views": 1003,
    "subscribers": 3,
    "videos": 12,
-   "rank_views": 869,
-   "rank_subscribers": 884,
+   "rank_views": 870,
+   "rank_subscribers": 883,
    "rank_videos": 802,
    "gain_30d": null,
    "rank_gain_30d": null,
@@ -240,10 +240,10 @@
   {
    "channel_id": "UCOMFYWsnabVbZf7c1l1NVgw",
    "name": "USA Golf Podcast",
-   "views": 957,
+   "views": 958,
    "subscribers": 2,
    "videos": 19,
-   "rank_views": 872,
+   "rank_views": 873,
    "rank_subscribers": 901,
    "rank_videos": 741,
    "gain_30d": null,
@@ -254,48 +254,48 @@
     "Kalamazoo Women's Golf Association (KWGA)"
    ],
    "below": [
-    "The God and Golf Podcast",
     "Pennsylvania Golf Podcast",
+    "The God and Golf Podcast",
     "Spicy Golf"
    ]
   },
   {
    "channel_id": "UCRe32CH5C6CB09D0Mpf0jYg",
    "name": "Pennsylvania Golf Podcast",
-   "views": 941,
+   "views": 956,
    "subscribers": 5,
    "videos": 8,
    "rank_views": 874,
-   "rank_subscribers": 858,
-   "rank_videos": 842,
+   "rank_subscribers": 859,
+   "rank_videos": 845,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "NoGimmiesGolfPodcast",
     "Kalamazoo Women's Golf Association (KWGA)",
-    "USA Golf Podcast",
-    "The God and Golf Podcast"
+    "USA Golf Podcast"
    ],
    "below": [
+    "The God and Golf Podcast",
     "Spicy Golf",
-    "Tim and Al Golf Show",
-    "Instant Golf Lesson®"
+    "Tim and Al Golf Show"
    ]
   },
   {
    "channel_id": "UCiuzATTre8w6Nut4IGcNQOg",
    "name": "Mississippi Golf",
-   "views": 904,
+   "views": 913,
    "subscribers": 3,
    "videos": 5,
    "rank_views": 879,
-   "rank_subscribers": 887,
-   "rank_videos": 883,
+   "rank_subscribers": 886,
+   "rank_videos": 890,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "Spicy Golf",
     "Tim and Al Golf Show",
-    "Instant Golf Lesson®",
-    "Golf Parameters"
+    "Instant Golf Lesson®"
    ],
    "below": [
     "Oregon State Women's Golf",
@@ -306,23 +306,45 @@
   {
    "channel_id": "UCrkeiXiYZyAo4c8DFfj_z0A",
    "name": "New York Golf Podcast",
-   "views": 885,
+   "views": 893,
    "subscribers": 1,
-   "videos": 10,
+   "videos": 11,
    "rank_views": 881,
-   "rank_subscribers": 940,
-   "rank_videos": 823,
+   "rank_subscribers": 941,
+   "rank_videos": 813,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Golf Parameters",
+    "Instant Golf Lesson®",
     "Mississippi Golf",
     "Oregon State Women's Golf"
    ],
    "below": [
     "Golf Trick Shot Guys",
     "PGAgolfbets",
-    "Hit the Green Podcast"
+    "Michigan Golf Podcast"
+   ]
+  },
+  {
+   "channel_id": "UCaAJJKGmy68Iz5MldYzpu6w",
+   "name": "Michigan Golf Podcast",
+   "views": 779,
+   "subscribers": 3,
+   "videos": 7,
+   "rank_views": 884,
+   "rank_subscribers": 882,
+   "rank_videos": 858,
+   "gain_30d": null,
+   "rank_gain_30d": null,
+   "above": [
+    "New York Golf Podcast",
+    "Golf Trick Shot Guys",
+    "PGAgolfbets"
+   ],
+   "below": [
+    "Hit the Green Podcast",
+    "Georgia Golf Podcast",
+    "Backspin The Golf Show"
    ]
   },
   {
@@ -330,38 +352,16 @@
    "name": "Georgia Golf Podcast",
    "views": 770,
    "subscribers": 1,
-   "videos": 7,
-   "rank_views": 885,
-   "rank_subscribers": 932,
-   "rank_videos": 853,
-   "gain_30d": null,
-   "rank_gain_30d": null,
-   "above": [
-    "Golf Trick Shot Guys",
-    "PGAgolfbets",
-    "Hit the Green Podcast"
-   ],
-   "below": [
-    "Michigan Golf Podcast",
-    "Backspin The Golf Show",
-    "Delaware Golf Podcast"
-   ]
-  },
-  {
-   "channel_id": "UCaAJJKGmy68Iz5MldYzpu6w",
-   "name": "Michigan Golf Podcast",
-   "views": 768,
-   "subscribers": 3,
-   "videos": 6,
+   "videos": 8,
    "rank_views": 886,
-   "rank_subscribers": 883,
-   "rank_videos": 861,
+   "rank_subscribers": 933,
+   "rank_videos": 841,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
     "PGAgolfbets",
-    "Hit the Green Podcast",
-    "Georgia Golf Podcast"
+    "Michigan Golf Podcast",
+    "Hit the Green Podcast"
    ],
    "below": [
     "Backspin The Golf Show",
@@ -372,17 +372,17 @@
   {
    "channel_id": "UCCoIcd_bXgm9oE8rp04wSMw",
    "name": "Delaware Golf Podcast",
-   "views": 703,
+   "views": 711,
    "subscribers": 0,
    "videos": 5,
    "rank_views": 888,
-   "rank_subscribers": 970,
-   "rank_videos": 880,
+   "rank_subscribers": 971,
+   "rank_videos": 888,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "Hit the Green Podcast",
     "Georgia Golf Podcast",
-    "Michigan Golf Podcast",
     "Backspin The Golf Show"
    ],
    "below": [
@@ -394,16 +394,16 @@
   {
    "channel_id": "UCKlyry3wIQaAFNQM3zSPn5A",
    "name": "North Carolina Golf Podcast",
-   "views": 694,
+   "views": 706,
    "subscribers": 1,
-   "videos": 5,
+   "videos": 6,
    "rank_views": 889,
-   "rank_subscribers": 938,
-   "rank_videos": 884,
+   "rank_subscribers": 939,
+   "rank_videos": 870,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Michigan Golf Podcast",
+    "Georgia Golf Podcast",
     "Backspin The Golf Show",
     "Delaware Golf Podcast"
    ],
@@ -419,37 +419,37 @@
    "views": 613,
    "subscribers": 2,
    "videos": 13,
-   "rank_views": 895,
+   "rank_views": 896,
    "rank_subscribers": 899,
    "rank_videos": 787,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Juan Luis Guillén",
     "Tee 2 Tee",
+    "Golf Is Hard, Right?",
     "LPGA Women's Golf Highlights 2021"
    ],
    "below": [
-    "Golf Is Hard, Right?",
     "Oregon Golf",
-    "Alabama Golf Podcast"
+    "Alabama Golf Podcast",
+    "Nevada Golf"
    ]
   },
   {
    "channel_id": "UCgjY6wXiQPpFvSX4-O0AOyg",
    "name": "Oregon Golf",
-   "views": 586,
+   "views": 599,
    "subscribers": 0,
    "videos": 10,
    "rank_views": 897,
-   "rank_subscribers": 972,
-   "rank_videos": 822,
+   "rank_subscribers": 973,
+   "rank_videos": 824,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "Golf Is Hard, Right?",
     "LPGA Women's Golf Highlights 2021",
-    "The Brett R. Smith Show",
-    "Golf Is Hard, Right?"
+    "The Brett R. Smith Show"
    ],
    "below": [
     "Alabama Golf Podcast",
@@ -460,17 +460,17 @@
   {
    "channel_id": "UCb1B-ZQahcGLcxnJ3T8b1nA",
    "name": "Alabama Golf Podcast",
-   "views": 584,
+   "views": 596,
    "subscribers": 2,
    "videos": 6,
    "rank_views": 898,
    "rank_subscribers": 905,
-   "rank_videos": 865,
+   "rank_videos": 871,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "LPGA Women's Golf Highlights 2021",
     "The Brett R. Smith Show",
-    "Golf Is Hard, Right?",
     "Oregon Golf"
    ],
    "below": [
@@ -482,16 +482,16 @@
   {
    "channel_id": "UC1p9GLoWRx4KTKFbJ8dvDxw",
    "name": "Nevada Golf",
-   "views": 572,
+   "views": 573,
    "subscribers": 0,
-   "videos": 8,
+   "videos": 9,
    "rank_views": 899,
-   "rank_subscribers": 979,
-   "rank_videos": 839,
+   "rank_subscribers": 980,
+   "rank_videos": 834,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Golf Is Hard, Right?",
+    "The Brett R. Smith Show",
     "Oregon Golf",
     "Alabama Golf Podcast"
    ],
@@ -504,12 +504,12 @@
   {
    "channel_id": "UCUFCX5yJrYZ4BQ_mXjJLOBg",
    "name": "Ohio Golf Podcast",
-   "views": 551,
+   "views": 555,
    "subscribers": 1,
-   "videos": 4,
+   "videos": 5,
    "rank_views": 900,
-   "rank_subscribers": 937,
-   "rank_videos": 907,
+   "rank_subscribers": 938,
+   "rank_videos": 891,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -526,12 +526,12 @@
   {
    "channel_id": "UCrlii3Ar9m2QtqdXszrVqMQ",
    "name": "Massachusetts Golf Podcast",
-   "views": 547,
+   "views": 552,
    "subscribers": 0,
-   "videos": 6,
+   "videos": 7,
    "rank_views": 901,
-   "rank_subscribers": 989,
-   "rank_videos": 866,
+   "rank_subscribers": 990,
+   "rank_videos": 861,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -548,12 +548,12 @@
   {
    "channel_id": "UC-9XJKShmBI1JqUdbVFQSfA",
    "name": "OahuGolf",
-   "views": 510,
+   "views": 511,
    "subscribers": 2,
    "videos": 3,
    "rank_views": 902,
    "rank_subscribers": 904,
-   "rank_videos": 937,
+   "rank_videos": 943,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -570,12 +570,12 @@
   {
    "channel_id": "UCQTh54sX4A5_z4wZRLRVP5w",
    "name": "Northern California Golf Podcast",
-   "views": 478,
+   "views": 480,
    "subscribers": 1,
    "videos": 7,
    "rank_views": 906,
-   "rank_subscribers": 933,
-   "rank_videos": 854,
+   "rank_subscribers": 934,
+   "rank_videos": 859,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -585,19 +585,19 @@
    ],
    "below": [
     "Southern California Golf Podcast",
-    "UW-Stout Women's Golf",
-    "Idaho Golf Podcast"
+    "Idaho Golf Podcast",
+    "UW-Stout Women's Golf"
    ]
   },
   {
    "channel_id": "UCBFt6th19bQAUdmUihpLWwA",
    "name": "Southern California Golf Podcast",
-   "views": 460,
+   "views": 464,
    "subscribers": 4,
-   "videos": 9,
+   "videos": 10,
    "rank_views": 907,
    "rank_subscribers": 871,
-   "rank_videos": 830,
+   "rank_videos": 823,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -606,47 +606,47 @@
     "Northern California Golf Podcast"
    ],
    "below": [
-    "UW-Stout Women's Golf",
     "Idaho Golf Podcast",
+    "UW-Stout Women's Golf",
     "Georgia Senior Women's Golf Association"
    ]
   },
   {
    "channel_id": "UCF0CyKaalexXkZJHa9BkaUg",
    "name": "Idaho Golf Podcast",
-   "views": 447,
+   "views": 461,
    "subscribers": 0,
-   "videos": 5,
-   "rank_views": 909,
-   "rank_subscribers": 969,
-   "rank_videos": 879,
+   "videos": 6,
+   "rank_views": 908,
+   "rank_subscribers": 970,
+   "rank_videos": 865,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "Golf Trickz",
     "Northern California Golf Podcast",
-    "Southern California Golf Podcast",
-    "UW-Stout Women's Golf"
+    "Southern California Golf Podcast"
    ],
    "below": [
+    "UW-Stout Women's Golf",
     "Georgia Senior Women's Golf Association",
-    "New Jersey Golf Podcast",
-    "Two Tone Golf"
+    "New Jersey Golf Podcast"
    ]
   },
   {
    "channel_id": "UCERtJXoB-RtEJlI-Tu-piGw",
    "name": "New Jersey Golf Podcast",
-   "views": 440,
+   "views": 443,
    "subscribers": 1,
-   "videos": 12,
+   "videos": 13,
    "rank_views": 911,
-   "rank_subscribers": 930,
-   "rank_videos": 801,
+   "rank_subscribers": 931,
+   "rank_videos": 788,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "UW-Stout Women's Golf",
     "Idaho Golf Podcast",
+    "UW-Stout Women's Golf",
     "Georgia Senior Women's Golf Association"
    ],
    "below": [
@@ -658,88 +658,88 @@
   {
    "channel_id": "UC5TEXiW2wiW2xyj1z2pwsgg",
    "name": "Alaska Golf Podcast",
-   "views": 351,
+   "views": 360,
    "subscribers": 3,
    "videos": 7,
-   "rank_views": 920,
-   "rank_subscribers": 886,
-   "rank_videos": 856,
+   "rank_views": 918,
+   "rank_subscribers": 885,
+   "rank_videos": 860,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "A Touch of Class Golf Podcast",
-    "WOMEN'S GOLF DAY GREECE",
-    "Across The Pond Golf"
+    "The Dad Golf Podcast",
+    "Three Putt Par",
+    "A Touch of Class Golf Podcast"
    ],
    "below": [
+    "South Carolina Golf Podcast",
     "Maine Golf Podcast",
-    "South Carolina Golf Podcast",
-    "Fereneze Golf Club "
-   ]
-  },
-  {
-   "channel_id": "UCmq4kMP_IFenagPKjPwaiBw",
-   "name": "Maine Golf Podcast",
-   "views": 350,
-   "subscribers": 0,
-   "videos": 6,
-   "rank_views": 921,
-   "rank_subscribers": 982,
-   "rank_videos": 864,
-   "gain_30d": null,
-   "rank_gain_30d": null,
-   "above": [
-    "WOMEN'S GOLF DAY GREECE",
-    "Across The Pond Golf",
-    "Alaska Golf Podcast"
-   ],
-   "below": [
-    "South Carolina Golf Podcast",
-    "Fereneze Golf Club ",
-    "Hawaii Golf Podcast"
+    "WOMEN'S GOLF DAY GREECE"
    ]
   },
   {
    "channel_id": "UCEp7mDEF9FK43LGEtK7AONA",
    "name": "South Carolina Golf Podcast",
-   "views": 349,
+   "views": 355,
    "subscribers": 2,
-   "videos": 8,
-   "rank_views": 922,
+   "videos": 9,
+   "rank_views": 919,
    "rank_subscribers": 900,
-   "rank_videos": 838,
+   "rank_videos": 832,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Across The Pond Golf",
-    "Alaska Golf Podcast",
-    "Maine Golf Podcast"
+    "Three Putt Par",
+    "A Touch of Class Golf Podcast",
+    "Alaska Golf Podcast"
    ],
    "below": [
-    "Fereneze Golf Club ",
-    "Hawaii Golf Podcast",
-    "KBZZ"
+    "Maine Golf Podcast",
+    "WOMEN'S GOLF DAY GREECE",
+    "Across The Pond Golf"
+   ]
+  },
+  {
+   "channel_id": "UCmq4kMP_IFenagPKjPwaiBw",
+   "name": "Maine Golf Podcast",
+   "views": 355,
+   "subscribers": 0,
+   "videos": 6,
+   "rank_views": 920,
+   "rank_subscribers": 983,
+   "rank_videos": 869,
+   "gain_30d": null,
+   "rank_gain_30d": null,
+   "above": [
+    "A Touch of Class Golf Podcast",
+    "Alaska Golf Podcast",
+    "South Carolina Golf Podcast"
+   ],
+   "below": [
+    "WOMEN'S GOLF DAY GREECE",
+    "Across The Pond Golf",
+    "Mister Golf"
    ]
   },
   {
    "channel_id": "UClXiiwl4omKNet6aQJUCIgA",
    "name": "Hawaii Golf Podcast",
-   "views": 335,
+   "views": 338,
    "subscribers": 1,
-   "videos": 7,
+   "videos": 8,
    "rank_views": 924,
-   "rank_subscribers": 934,
-   "rank_videos": 855,
+   "rank_subscribers": 935,
+   "rank_videos": 842,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Maine Golf Podcast",
-    "South Carolina Golf Podcast",
-    "Fereneze Golf Club "
+    "WOMEN'S GOLF DAY GREECE",
+    "Across The Pond Golf",
+    "Mister Golf"
    ],
    "below": [
+    "Fereneze Golf Club ",
     "KBZZ",
-    "Mister Golf",
     "Indiana Golf Podcast"
    ]
   },
@@ -749,86 +749,86 @@
    "views": 330,
    "subscribers": 2,
    "videos": 8,
-   "rank_views": 925,
+   "rank_views": 926,
    "rank_subscribers": 903,
-   "rank_videos": 840,
+   "rank_videos": 843,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "South Carolina Golf Podcast",
-    "Fereneze Golf Club ",
-    "Hawaii Golf Podcast"
+    "Mister Golf",
+    "Hawaii Golf Podcast",
+    "Fereneze Golf Club "
    ],
    "below": [
-    "Mister Golf",
     "Indiana Golf Podcast",
-    "Sub Par Golf Vlogs"
+    "Sub Par Golf Vlogs",
+    "South Dakota Golf"
    ]
   },
   {
    "channel_id": "UCAU1rEmPGxH3LioSlWIRKTA",
    "name": "Indiana Golf Podcast",
-   "views": 321,
+   "views": 329,
    "subscribers": 0,
    "videos": 4,
    "rank_views": 927,
-   "rank_subscribers": 988,
-   "rank_videos": 910,
+   "rank_subscribers": 989,
+   "rank_videos": 924,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
     "Hawaii Golf Podcast",
-    "KBZZ",
-    "Mister Golf"
+    "Fereneze Golf Club ",
+    "KBZZ"
    ],
    "below": [
     "Sub Par Golf Vlogs",
-    "Palm Springs Golf Podcast",
-    "Two Birds Golf"
-   ]
-  },
-  {
-   "channel_id": "UCuNf-LPc3PqQC-o1TOcDXSw",
-   "name": "Palm Springs Golf Podcast",
-   "views": 303,
-   "subscribers": 3,
-   "videos": 9,
-   "rank_views": 929,
-   "rank_subscribers": 885,
-   "rank_videos": 831,
-   "gain_30d": null,
-   "rank_gain_30d": null,
-   "above": [
-    "Mister Golf",
-    "Indiana Golf Podcast",
-    "Sub Par Golf Vlogs"
-   ],
-   "below": [
-    "Two Birds Golf",
     "South Dakota Golf",
-    "Arizona Women's Golf Association"
+    "Palm Springs Golf Podcast"
    ]
   },
   {
    "channel_id": "UC3qgbdZeawd8RDLUKlxpUTw",
    "name": "South Dakota Golf",
-   "views": 292,
+   "views": 314,
    "subscribers": 1,
    "videos": 5,
-   "rank_views": 931,
-   "rank_subscribers": 939,
-   "rank_videos": 885,
+   "rank_views": 929,
+   "rank_subscribers": 940,
+   "rank_videos": 892,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Sub Par Golf Vlogs",
-    "Palm Springs Golf Podcast",
-    "Two Birds Golf"
+    "KBZZ",
+    "Indiana Golf Podcast",
+    "Sub Par Golf Vlogs"
    ],
    "below": [
-    "Arizona Women's Golf Association",
+    "Palm Springs Golf Podcast",
+    "Two Birds Golf",
+    "K&G Golf"
+   ]
+  },
+  {
+   "channel_id": "UCuNf-LPc3PqQC-o1TOcDXSw",
+   "name": "Palm Springs Golf Podcast",
+   "views": 304,
+   "subscribers": 3,
+   "videos": 9,
+   "rank_views": 930,
+   "rank_subscribers": 884,
+   "rank_videos": 833,
+   "gain_30d": null,
+   "rank_gain_30d": null,
+   "above": [
+    "Indiana Golf Podcast",
+    "Sub Par Golf Vlogs",
+    "South Dakota Golf"
+   ],
+   "below": [
+    "Two Birds Golf",
     "K&G Golf",
-    "The Clubhouse Briefing Golf Podcast"
+    "Arizona Women's Golf Association"
    ]
   },
   {
@@ -836,10 +836,10 @@
    "name": "Connecticut Golf Podcast",
    "views": 247,
    "subscribers": 0,
-   "videos": 3,
+   "videos": 4,
    "rank_views": 938,
-   "rank_subscribers": 983,
-   "rank_videos": 933,
+   "rank_subscribers": 984,
+   "rank_videos": 919,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -848,20 +848,20 @@
     "U.S. Adaptive Golf Alliance (USAGA)"
    ],
    "below": [
-    "Utah Golf Podcast",
+    "Montana Golf Podcast",
     "Charline Golf ",
-    "Kansas Golf Podcast"
+    "Utah Golf Podcast"
    ]
   },
   {
-   "channel_id": "UCHPp7Dx_uBSZ_slI4w8VAVg",
-   "name": "Utah Golf Podcast",
-   "views": 226,
+   "channel_id": "UC2QYqxD9kvoDOCr7ZOMH0Mw",
+   "name": "Montana Golf Podcast",
+   "views": 241,
    "subscribers": 0,
-   "videos": 5,
+   "videos": 6,
    "rank_views": 939,
-   "rank_subscribers": 964,
-   "rank_videos": 878,
+   "rank_subscribers": 991,
+   "rank_videos": 872,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -871,25 +871,47 @@
    ],
    "below": [
     "Charline Golf ",
+    "Utah Golf Podcast",
+    "Kansas Golf Podcast"
+   ]
+  },
+  {
+   "channel_id": "UCHPp7Dx_uBSZ_slI4w8VAVg",
+   "name": "Utah Golf Podcast",
+   "views": 234,
+   "subscribers": 0,
+   "videos": 5,
+   "rank_views": 941,
+   "rank_subscribers": 965,
+   "rank_videos": 887,
+   "gain_30d": null,
+   "rank_gain_30d": null,
+   "above": [
+    "Connecticut Golf Podcast",
+    "Montana Golf Podcast",
+    "Charline Golf "
+   ],
+   "below": [
     "Kansas Golf Podcast",
-    "Vermont Golf"
+    "Vermont Golf",
+    "Golf Trick Shots"
    ]
   },
   {
    "channel_id": "UC0lMJBYCPHGw18PKBfUC8Tw",
    "name": "Kansas Golf Podcast",
-   "views": 222,
+   "views": 225,
    "subscribers": 0,
-   "videos": 3,
-   "rank_views": 941,
-   "rank_subscribers": 981,
-   "rank_videos": 932,
+   "videos": 4,
+   "rank_views": 942,
+   "rank_subscribers": 982,
+   "rank_videos": 918,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Connecticut Golf Podcast",
-    "Utah Golf Podcast",
-    "Charline Golf "
+    "Montana Golf Podcast",
+    "Charline Golf ",
+    "Utah Golf Podcast"
    ],
    "below": [
     "Vermont Golf",
@@ -902,15 +924,15 @@
    "name": "Vermont Golf",
    "views": 222,
    "subscribers": 0,
-   "videos": 3,
-   "rank_views": 942,
-   "rank_subscribers": 986,
-   "rank_videos": 936,
+   "videos": 4,
+   "rank_views": 943,
+   "rank_subscribers": 987,
+   "rank_videos": 923,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Utah Golf Podcast",
     "Charline Golf ",
+    "Utah Golf Podcast",
     "Kansas Golf Podcast"
    ],
    "below": [
@@ -922,12 +944,12 @@
   {
    "channel_id": "UC1f-xfQzsOueeoeRdgn4uvw",
    "name": "Oklahoma Golf",
-   "views": 203,
+   "views": 204,
    "subscribers": 0,
-   "videos": 2,
-   "rank_views": 945,
-   "rank_subscribers": 974,
-   "rank_videos": 952,
+   "videos": 3,
+   "rank_views": 946,
+   "rank_subscribers": 975,
+   "rank_videos": 940,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -936,20 +958,20 @@
     "GolfTrickShots"
    ],
    "below": [
-    "Montana Golf Podcast",
     "Tennessee Golf Podcast",
+    "Rhode Island Golf",
     "The High School Golf Podcast"
    ]
   },
   {
-   "channel_id": "UC2QYqxD9kvoDOCr7ZOMH0Mw",
-   "name": "Montana Golf Podcast",
-   "views": 188,
-   "subscribers": 0,
-   "videos": 5,
-   "rank_views": 946,
-   "rank_subscribers": 990,
-   "rank_videos": 886,
+   "channel_id": "UCGlQ2YRAw47WI0T7cFNiW8A",
+   "name": "Tennessee Golf Podcast",
+   "views": 184,
+   "subscribers": 1,
+   "videos": 6,
+   "rank_views": 947,
+   "rank_subscribers": 936,
+   "rank_videos": 867,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -958,97 +980,75 @@
     "Oklahoma Golf"
    ],
    "below": [
-    "Tennessee Golf Podcast",
-    "The High School Golf Podcast",
-    "Rhode Island Golf"
-   ]
-  },
-  {
-   "channel_id": "UCGlQ2YRAw47WI0T7cFNiW8A",
-   "name": "Tennessee Golf Podcast",
-   "views": 181,
-   "subscribers": 1,
-   "videos": 6,
-   "rank_views": 947,
-   "rank_subscribers": 935,
-   "rank_videos": 862,
-   "gain_30d": null,
-   "rank_gain_30d": null,
-   "above": [
-    "GolfTrickShots",
-    "Oklahoma Golf",
-    "Montana Golf Podcast"
-   ],
-   "below": [
-    "The High School Golf Podcast",
     "Rhode Island Golf",
-    "Maryland Golf Podcast"
+    "The High School Golf Podcast",
+    "Minnesota Golf Podcast"
    ]
   },
   {
    "channel_id": "UCSYJIHMogEcrWAKZE15t3Sg",
    "name": "Rhode Island Golf",
-   "views": 176,
+   "views": 179,
    "subscribers": 1,
-   "videos": 3,
-   "rank_views": 949,
-   "rank_subscribers": 936,
-   "rank_videos": 934,
-   "gain_30d": null,
-   "rank_gain_30d": null,
-   "above": [
-    "Montana Golf Podcast",
-    "Tennessee Golf Podcast",
-    "The High School Golf Podcast"
-   ],
-   "below": [
-    "Maryland Golf Podcast",
-    "Minnesota Golf Podcast",
-    "The Golf Legacy"
-   ]
-  },
-  {
-   "channel_id": "UCRVd1yJMw6IWutQCFaiyzrw",
-   "name": "Maryland Golf Podcast",
-   "views": 171,
-   "subscribers": 0,
    "videos": 4,
-   "rank_views": 950,
-   "rank_subscribers": 987,
-   "rank_videos": 909,
+   "rank_views": 948,
+   "rank_subscribers": 937,
+   "rank_videos": 920,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Tennessee Golf Podcast",
-    "The High School Golf Podcast",
-    "Rhode Island Golf"
+    "GolfTrickShots",
+    "Oklahoma Golf",
+    "Tennessee Golf Podcast"
    ],
    "below": [
+    "The High School Golf Podcast",
     "Minnesota Golf Podcast",
-    "The Golf Legacy",
-    "New Mexico Golf"
+    "Maryland Golf Podcast"
    ]
   },
   {
    "channel_id": "UCoA9A2EAmwfhEekQNqU-_3A",
    "name": "Minnesota Golf Podcast",
-   "views": 168,
+   "views": 177,
    "subscribers": 0,
    "videos": 4,
-   "rank_views": 951,
-   "rank_subscribers": 984,
-   "rank_videos": 908,
+   "rank_views": 950,
+   "rank_subscribers": 985,
+   "rank_videos": 921,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "The High School Golf Podcast",
+    "Tennessee Golf Podcast",
     "Rhode Island Golf",
-    "Maryland Golf Podcast"
+    "The High School Golf Podcast"
+   ],
+   "below": [
+    "Maryland Golf Podcast",
+    "The Golf Legacy",
+    "New Mexico Golf"
+   ]
+  },
+  {
+   "channel_id": "UCRVd1yJMw6IWutQCFaiyzrw",
+   "name": "Maryland Golf Podcast",
+   "views": 176,
+   "subscribers": 0,
+   "videos": 5,
+   "rank_views": 951,
+   "rank_subscribers": 988,
+   "rank_videos": 893,
+   "gain_30d": null,
+   "rank_gain_30d": null,
+   "above": [
+    "Rhode Island Golf",
+    "The High School Golf Podcast",
+    "Minnesota Golf Podcast"
    ],
    "below": [
     "The Golf Legacy",
     "New Mexico Golf",
-    "Las Vegas Women's Golf School"
+    "Kentucky Golf Podcast"
    ]
   },
   {
@@ -1056,76 +1056,76 @@
    "name": "New Mexico Golf",
    "views": 162,
    "subscribers": 1,
-   "videos": 5,
+   "videos": 6,
    "rank_views": 953,
-   "rank_subscribers": 931,
-   "rank_videos": 882,
+   "rank_subscribers": 932,
+   "rank_videos": 866,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Maryland Golf Podcast",
     "Minnesota Golf Podcast",
+    "Maryland Golf Podcast",
     "The Golf Legacy"
    ],
    "below": [
-    "Las Vegas Women's Golf School",
     "Kentucky Golf Podcast",
-    "Missouri Golf Podcast"
+    "Missouri Golf Podcast",
+    "Las Vegas Women's Golf School"
    ]
   },
   {
    "channel_id": "UCcNuTxwfwUUKBJxg0hiPq1A",
    "name": "Kentucky Golf Podcast",
-   "views": 158,
+   "views": 161,
    "subscribers": 0,
-   "videos": 3,
-   "rank_views": 955,
-   "rank_subscribers": 978,
-   "rank_videos": 930,
+   "videos": 4,
+   "rank_views": 954,
+   "rank_subscribers": 979,
+   "rank_videos": 916,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "Maryland Golf Podcast",
     "The Golf Legacy",
-    "New Mexico Golf",
-    "Las Vegas Women's Golf School"
+    "New Mexico Golf"
    ],
    "below": [
     "Missouri Golf Podcast",
-    "NXT Gen Golf ",
-    "University of Houston Women's Golf"
+    "Las Vegas Women's Golf School",
+    "NXT Gen Golf "
    ]
   },
   {
    "channel_id": "UCRRxSaZYxDhH2pHAptHAZrQ",
    "name": "Missouri Golf Podcast",
-   "views": 157,
+   "views": 159,
    "subscribers": 0,
-   "videos": 3,
-   "rank_views": 956,
-   "rank_subscribers": 968,
-   "rank_videos": 926,
+   "videos": 4,
+   "rank_views": 955,
+   "rank_subscribers": 969,
+   "rank_videos": 913,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "The Golf Legacy",
     "New Mexico Golf",
-    "Las Vegas Women's Golf School",
     "Kentucky Golf Podcast"
    ],
    "below": [
+    "Las Vegas Women's Golf School",
     "NXT Gen Golf ",
-    "University of Houston Women's Golf",
-    "CSULA Women's Golf"
+    "University of Houston Women's Golf"
    ]
   },
   {
    "channel_id": "UCQlJOqZTKrORiLOA0c5gM1A",
    "name": "North Dakota Golf",
-   "views": 138,
+   "views": 140,
    "subscribers": 1,
-   "videos": 2,
+   "videos": 3,
    "rank_views": 962,
-   "rank_subscribers": 941,
-   "rank_videos": 954,
+   "rank_subscribers": 942,
+   "rank_videos": 944,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -1142,12 +1142,12 @@
   {
    "channel_id": "UCVA1wxdgQiu7T3ZpRTb5IrA",
    "name": "Nebraska Golf Podcast",
-   "views": 131,
+   "views": 133,
    "subscribers": 0,
-   "videos": 3,
+   "videos": 4,
    "rank_views": 964,
-   "rank_subscribers": 985,
-   "rank_videos": 935,
+   "rank_subscribers": 986,
+   "rank_videos": 922,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -1157,19 +1157,19 @@
    ],
    "below": [
     "New Hampshire Golf Podcast",
-    "Golf Business Technology",
-    "Illinois Golf Podcast"
+    "Illinois Golf Podcast",
+    "Golf Business Technology"
    ]
   },
   {
    "channel_id": "UCNlWDJEbyiAdR4MrQeN-h7Q",
    "name": "New Hampshire Golf Podcast",
-   "views": 127,
+   "views": 129,
    "subscribers": 0,
-   "videos": 3,
+   "videos": 4,
    "rank_views": 965,
-   "rank_subscribers": 976,
-   "rank_videos": 929,
+   "rank_subscribers": 977,
+   "rank_videos": 915,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -1178,53 +1178,53 @@
     "Nebraska Golf Podcast"
    ],
    "below": [
-    "Golf Business Technology",
     "Illinois Golf Podcast",
-    "National Women's Golf Association"
+    "Golf Business Technology",
+    "Iowa Golf Podcast"
    ]
   },
   {
    "channel_id": "UCu4OhIww0HPUyp1-b0-vfEQ",
    "name": "Illinois Golf Podcast",
-   "views": 118,
+   "views": 123,
    "subscribers": 0,
-   "videos": 3,
-   "rank_views": 967,
-   "rank_subscribers": 967,
-   "rank_videos": 925,
+   "videos": 4,
+   "rank_views": 966,
+   "rank_subscribers": 968,
+   "rank_videos": 912,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "Golf trickshots",
     "Nebraska Golf Podcast",
-    "New Hampshire Golf Podcast",
-    "Golf Business Technology"
+    "New Hampshire Golf Podcast"
    ],
    "below": [
-    "National Women's Golf Association",
+    "Golf Business Technology",
     "Iowa Golf Podcast",
-    "Kristilynn Tugado - 2028 - Women's Golf"
+    "National Women's Golf Association"
    ]
   },
   {
    "channel_id": "UCpKJ4W725K86yMGve0KpSfw",
    "name": "Iowa Golf Podcast",
-   "views": 117,
+   "views": 118,
    "subscribers": 0,
-   "videos": 3,
-   "rank_views": 969,
-   "rank_subscribers": 980,
-   "rank_videos": 931,
+   "videos": 4,
+   "rank_views": 968,
+   "rank_subscribers": 981,
+   "rank_videos": 917,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Golf Business Technology",
+    "New Hampshire Golf Podcast",
     "Illinois Golf Podcast",
-    "National Women's Golf Association"
+    "Golf Business Technology"
    ],
    "below": [
+    "National Women's Golf Association",
     "Kristilynn Tugado - 2028 - Women's Golf",
-    "Kauai Golf",
-    "The Sandbaggers PGA Tour DFS Podcast"
+    "Kauai Golf"
    ]
   },
   {
@@ -1234,35 +1234,35 @@
    "subscribers": 0,
    "videos": 3,
    "rank_views": 971,
-   "rank_subscribers": 975,
-   "rank_videos": 928,
+   "rank_subscribers": 976,
+   "rank_videos": 941,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "National Women's Golf Association",
     "Iowa Golf Podcast",
+    "National Women's Golf Association",
     "Kristilynn Tugado - 2028 - Women's Golf"
    ],
    "below": [
     "The Sandbaggers PGA Tour DFS Podcast",
-    "Women's Golf Day Greece",
-    "Grain Golf"
+    "Grain Golf",
+    "Women's Golf Day Greece"
    ]
   },
   {
    "channel_id": "UC09RiZBpaI_n5tXpRksdsKw",
    "name": "Louisiana Golf Podcast",
-   "views": 58,
+   "views": 61,
    "subscribers": 0,
    "videos": 5,
    "rank_views": 978,
-   "rank_subscribers": 973,
-   "rank_videos": 881,
+   "rank_subscribers": 974,
+   "rank_videos": 889,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "The Comedy Pit",
     "Muni Golf | Course Conquest",
+    "The Comedy Pit",
     "Golf trick shots"
    ],
    "below": [
@@ -1276,14 +1276,14 @@
    "name": "West Virginia Golf Podcast",
    "views": 51,
    "subscribers": 0,
-   "videos": 3,
+   "videos": 4,
    "rank_views": 979,
-   "rank_subscribers": 971,
-   "rank_videos": 927,
+   "rank_subscribers": 972,
+   "rank_videos": 914,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
-    "Muni Golf | Course Conquest",
+    "The Comedy Pit",
     "Golf trick shots",
     "Louisiana Golf Podcast"
    ],
@@ -1296,12 +1296,12 @@
   {
    "channel_id": "UCvqM89jsLpoTkVJ_8vttrwA",
    "name": "Maui Golf Podcast",
-   "views": 48,
+   "views": 49,
    "subscribers": 2,
    "videos": 6,
    "rank_views": 981,
    "rank_subscribers": 902,
-   "rank_videos": 863,
+   "rank_videos": 868,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
@@ -1320,16 +1320,16 @@
    "name": "Wyoming Golf Podcast",
    "views": 24,
    "subscribers": 0,
-   "videos": 2,
+   "videos": 3,
    "rank_views": 999,
-   "rank_subscribers": 977,
-   "rank_videos": 953,
+   "rank_subscribers": 978,
+   "rank_videos": 942,
    "gain_30d": null,
    "rank_gain_30d": null,
    "above": [
+    "Houston Golf Lesson",
     "Golf Club Reviews",
-    "Michigan Women's Golf Association",
-    "On The Tee Golf"
+    "Michigan Women's Golf Association"
    ],
    "below": [
     "Golf Reviews ",
@@ -1344,7 +1344,7 @@
    "subscribers": 0,
    "videos": 0,
    "rank_views": 1026,
-   "rank_subscribers": 966,
+   "rank_subscribers": 967,
    "rank_videos": 1024,
    "gain_30d": null,
    "rank_gain_30d": null,
@@ -1366,7 +1366,7 @@
    "subscribers": 0,
    "videos": 0,
    "rank_views": 1027,
-   "rank_subscribers": 991,
+   "rank_subscribers": 992,
    "rank_videos": 1025,
    "gain_30d": null,
    "rank_gain_30d": null,

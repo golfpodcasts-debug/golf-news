@@ -1,13 +1,13 @@
 {
  "v": 1,
  "kind": "month",
- "built_at": "2027-01-01T04:38+00:00",
+ "built_at": "2027-01-02T00:38+00:00",
  "label": "Top 50 Golf Podcast Episodes This Month",
  "window": [
-  "2026-12-02T04:38+00:00",
-  "2027-01-01T04:38+00:00"
+  "2026-12-03T00:38+00:00",
+  "2027-01-02T00:38+00:00"
  ],
- "eligible_count": 217,
+ "eligible_count": 216,
  "items": [
   {
    "video_id": "k2lrPcZAWNs",
@@ -17,7 +17,7 @@
    "series": "The Rick Shiels Golf Show Podcast",
    "published": "2026-12-08T10:52:04Z",
    "duration_min": 44,
-   "views": 263278,
+   "views": 263432,
    "gpusa": false,
    "category": "podcast",
    "rank": 1
@@ -30,7 +30,7 @@
    "series": "Fore Play",
    "published": "2026-12-10T11:00:16Z",
    "duration_min": 96,
-   "views": 70676,
+   "views": 70752,
    "gpusa": false,
    "category": "podcast",
    "rank": 2
@@ -43,7 +43,7 @@
    "series": "Fore Play",
    "published": "2026-12-03T11:00:33Z",
    "duration_min": 99,
-   "views": 65485,
+   "views": 65503,
    "gpusa": false,
    "category": "podcast",
    "rank": 3
@@ -56,7 +56,7 @@
    "series": "Fore Play",
    "published": "2026-12-08T11:00:38Z",
    "duration_min": 80,
-   "views": 46529,
+   "views": 46541,
    "gpusa": false,
    "category": "podcast",
    "rank": 4
@@ -69,7 +69,7 @@
    "series": "The Rick Shiels Golf Show Podcast",
    "published": "2026-12-11T10:00:13Z",
    "duration_min": 61,
-   "views": 37743,
+   "views": 37870,
    "gpusa": false,
    "category": "podcast",
    "rank": 5
@@ -82,7 +82,7 @@
    "series": "The Rick Shiels Golf Show Podcast",
    "published": "2026-12-18T10:00:04Z",
    "duration_min": 75,
-   "views": 36448,
+   "views": 36838,
    "gpusa": false,
    "category": "podcast",
    "rank": 6
@@ -95,7 +95,7 @@
    "series": "(channel)",
    "published": "2026-12-15T08:00:33Z",
    "duration_min": 50,
-   "views": 34667,
+   "views": 34717,
    "gpusa": false,
    "category": "podcast",
    "rank": 7
@@ -108,7 +108,7 @@
    "series": "No Laying Up - Golf Podcast",
    "published": "2026-12-09T03:22:01Z",
    "duration_min": 106,
-   "views": 34477,
+   "views": 34552,
    "gpusa": false,
    "category": "podcast",
    "rank": 8
@@ -121,7 +121,7 @@
    "series": "Hack It Out Golf",
    "published": "2026-12-24T18:00:17Z",
    "duration_min": 37,
-   "views": 28088,
+   "views": 29322,
    "gpusa": false,
    "category": "podcast",
    "rank": 9
@@ -134,7 +134,7 @@
    "series": "The Big Swing with Jimmy Roberts",
    "published": "2026-12-08T23:00:18Z",
    "duration_min": 49,
-   "views": 27953,
+   "views": 27962,
    "gpusa": false,
    "category": "podcast",
    "rank": 10
@@ -147,7 +147,7 @@
    "series": "The Podcast",
    "published": "2026-12-18T11:00:30Z",
    "duration_min": 36,
-   "views": 27283,
+   "views": 27857,
    "gpusa": false,
    "category": "podcast",
    "rank": 11
@@ -160,10 +160,23 @@
    "series": "The Big Swing with Jimmy Roberts",
    "published": "2026-12-15T23:00:13Z",
    "duration_min": 47,
-   "views": 27166,
+   "views": 27172,
    "gpusa": false,
    "category": "podcast",
    "rank": 12
+  },
+  {
+   "video_id": "aJvjtUFWbRw",
+   "url": "https://www.youtube.com/watch?v=aJvjtUFWbRw",
+   "title": "2027 Goals | Trap Draw, Ep 427",
+   "channel": "No Laying Up Podcast",
+   "series": "The TrapDraw Podcast",
+   "published": "2026-12-30T10:00:14Z",
+   "duration_min": 168,
+   "views": 25593,
+   "gpusa": false,
+   "category": "podcast",
+   "rank": 13
   },
   {
    "video_id": "QosaJK1ueXg",
@@ -173,10 +186,10 @@
    "series": "No Laying Up - Golf Podcast",
    "published": "2026-12-28T06:40:01Z",
    "duration_min": 125,
-   "views": 23676,
+   "views": 24465,
    "gpusa": false,
    "category": "podcast",
-   "rank": 13
+   "rank": 14
   },
   {
    "video_id": "F19h7-wZjyg",
@@ -186,20 +199,7 @@
    "series": "The Big Swing with Jimmy Roberts",
    "published": "2026-12-22T23:00:16Z",
    "duration_min": 32,
-   "views": 23294,
-   "gpusa": false,
-   "category": "podcast",
-   "rank": 14
-  },
-  {
-   "video_id": "4lD9ndkdi6k",
-   "url": "https://www.youtube.com/watch?v=4lD9ndkdi6k",
-   "title": "TPC Twin Cities Gets Elevated + Justin Thomas Interview | NLU Pod, Ep 1244",
-   "channel": "No Laying Up Podcast",
-   "series": "No Laying Up - Golf Podcast",
-   "published": "2026-12-21T05:17:29Z",
-   "duration_min": 115,
-   "views": 22813,
+   "views": 23319,
    "gpusa": false,
    "category": "podcast",
    "rank": 15
@@ -212,7 +212,7 @@
    "series": "The Shotgun Start | Full Episodes",
    "published": "2026-12-09T02:30:08Z",
    "duration_min": 181,
-   "views": 12927,
+   "views": 12970,
    "gpusa": false,
    "category": "podcast",
    "rank": 16
@@ -225,7 +225,7 @@
    "series": "The Golf Podcast",
    "published": "2026-12-21T19:15:13Z",
    "duration_min": 41,
-   "views": 11629,
+   "views": 11950,
    "gpusa": false,
    "category": "podcast",
    "rank": 17
@@ -238,7 +238,7 @@
    "series": "Kick Point: The Golf Gear Show",
    "published": "2026-12-04T16:00:06Z",
    "duration_min": 66,
-   "views": 10548,
+   "views": 10561,
    "gpusa": false,
    "category": "podcast",
    "rank": 18
@@ -251,7 +251,7 @@
    "series": "Wicked Smart Golf Podcast",
    "published": "2026-12-03T19:00:31Z",
    "duration_min": 63,
-   "views": 9995,
+   "views": 10085,
    "gpusa": false,
    "category": "podcast",
    "rank": 19
@@ -264,23 +264,10 @@
    "series": "The Podcast",
    "published": "2026-12-25T11:00:29Z",
    "duration_min": 31,
-   "views": 9781,
+   "views": 9947,
    "gpusa": false,
    "category": "podcast",
    "rank": 20
-  },
-  {
-   "video_id": "bDYg-rhTxeY",
-   "url": "https://www.youtube.com/watch?v=bDYg-rhTxeY",
-   "title": "Cameron Smith Wants Back on the PGA Tour, and It Won't Be Easy",
-   "channel": "Trey Wingo Golf",
-   "series": "(channel)",
-   "published": "2026-12-02T20:00:01Z",
-   "duration_min": 19,
-   "views": 9550,
-   "gpusa": false,
-   "category": "podcast",
-   "rank": 21
   },
   {
    "video_id": "VNLbdMhIXKg",
@@ -290,10 +277,10 @@
    "series": "The Shotgun Start | Full Episodes",
    "published": "2026-12-18T23:30:13Z",
    "duration_min": 212,
-   "views": 9506,
+   "views": 9629,
    "gpusa": false,
    "category": "podcast",
-   "rank": 22
+   "rank": 21
   },
   {
    "video_id": "JJTW4qLvYbA",
@@ -303,10 +290,10 @@
    "series": "The Shotgun Start | Full Episodes",
    "published": "2026-12-16T12:01:02Z",
    "duration_min": 153,
-   "views": 8903,
+   "views": 8940,
    "gpusa": false,
    "category": "podcast",
-   "rank": 23
+   "rank": 22
   },
   {
    "video_id": "5rr1oddm8D4",
@@ -316,10 +303,10 @@
    "series": "Kick Point: The Golf Gear Show",
    "published": "2026-12-11T16:00:38Z",
    "duration_min": 93,
-   "views": 8859,
+   "views": 8876,
    "gpusa": false,
    "category": "podcast",
-   "rank": 24
+   "rank": 23
   },
   {
    "video_id": "w0n4uoaZNwg",
@@ -329,10 +316,10 @@
    "series": "Kick Point: The Golf Gear Show",
    "published": "2026-12-26T16:00:23Z",
    "duration_min": 62,
-   "views": 8171,
+   "views": 8460,
    "gpusa": false,
    "category": "podcast",
-   "rank": 25
+   "rank": 24
   },
   {
    "video_id": "1v-PHEHO12o",
@@ -342,10 +329,10 @@
    "series": "(channel)",
    "published": "2026-12-09T20:00:03Z",
    "duration_min": 21,
-   "views": 7985,
+   "views": 7986,
    "gpusa": false,
    "category": "podcast",
-   "rank": 26
+   "rank": 25
   },
   {
    "video_id": "0SyE6Fm5h84",
@@ -355,10 +342,10 @@
    "series": "SubPar",
    "published": "2026-12-15T22:00:07Z",
    "duration_min": 67,
-   "views": 7925,
+   "views": 7965,
    "gpusa": false,
    "category": "podcast",
-   "rank": 27
+   "rank": 26
   },
   {
    "video_id": "15xlUgtMT0M",
@@ -368,10 +355,10 @@
    "series": "SubPar",
    "published": "2026-12-08T23:30:10Z",
    "duration_min": 81,
-   "views": 7171,
+   "views": 7181,
    "gpusa": false,
    "category": "podcast",
-   "rank": 28
+   "rank": 27
   },
   {
    "video_id": "WJFcSZggRt4",
@@ -381,10 +368,10 @@
    "series": "Hack It Out Golf",
    "published": "2026-12-21T18:00:18Z",
    "duration_min": 34,
-   "views": 6848,
+   "views": 6920,
    "gpusa": false,
    "category": "podcast",
-   "rank": 29
+   "rank": 28
   },
   {
    "video_id": "aMQbtO3fbhY",
@@ -394,10 +381,10 @@
    "series": "The Fried Egg Golf Podcast",
    "published": "2026-12-09T12:00:23Z",
    "duration_min": 70,
-   "views": 5719,
+   "views": 5723,
    "gpusa": false,
    "category": "podcast",
-   "rank": 30
+   "rank": 29
   },
   {
    "video_id": "ObLUF1LgY4A",
@@ -407,10 +394,10 @@
    "series": "Hack It Out Golf",
    "published": "2026-12-19T15:21:27Z",
    "duration_min": 20,
-   "views": 5432,
+   "views": 5461,
    "gpusa": false,
    "category": "podcast",
-   "rank": 31
+   "rank": 30
   },
   {
    "video_id": "Oayc-w0c6nA",
@@ -420,10 +407,10 @@
    "series": "The Fried Egg Golf Podcast",
    "published": "2026-12-21T12:00:22Z",
    "duration_min": 100,
-   "views": 4806,
+   "views": 4899,
    "gpusa": false,
    "category": "podcast",
-   "rank": 32
+   "rank": 31
   },
   {
    "video_id": "o4bLfFHl7pI",
@@ -433,10 +420,10 @@
    "series": "Designing Golf Podcast",
    "published": "2026-12-11T12:00:00Z",
    "duration_min": 94,
-   "views": 4313,
+   "views": 4338,
    "gpusa": false,
    "category": "podcast",
-   "rank": 33
+   "rank": 32
   },
   {
    "video_id": "7TDMb_7OQqU",
@@ -446,23 +433,10 @@
    "series": "(channel)",
    "published": "2026-12-08T21:00:20Z",
    "duration_min": 27,
-   "views": 4221,
+   "views": 4222,
    "gpusa": false,
    "category": "podcast",
-   "rank": 34
-  },
-  {
-   "video_id": "fANFiTPzmVM",
-   "url": "https://www.youtube.com/watch?v=fANFiTPzmVM",
-   "title": "What 500 Million Golf Shots REALLY Reveal About Your Game!!",
-   "channel": "Your Golf NCG",
-   "series": "Your Golf Podcast",
-   "published": "2026-12-02T06:30:15Z",
-   "duration_min": 59,
-   "views": 3196,
-   "gpusa": false,
-   "category": "podcast",
-   "rank": 35
+   "rank": 33
   },
   {
    "video_id": "js3uC3d1AtU",
@@ -472,10 +446,23 @@
    "series": "Wicked Smart Golf Podcast",
    "published": "2026-12-10T18:30:10Z",
    "duration_min": 68,
-   "views": 2944,
+   "views": 2961,
    "gpusa": false,
    "category": "podcast",
-   "rank": 36
+   "rank": 34
+  },
+  {
+   "video_id": "J4scUg8Wb5w",
+   "url": "https://www.youtube.com/watch?v=J4scUg8Wb5w",
+   "title": "Rory McIlroy Can Make Masters History in 2027",
+   "channel": "Trey Wingo Golf",
+   "series": "(channel)",
+   "published": "2026-12-16T20:00:38Z",
+   "duration_min": 26,
+   "views": 2918,
+   "gpusa": false,
+   "category": "podcast",
+   "rank": 35
   },
   {
    "video_id": "MmQAgDMjyU0",
@@ -485,10 +472,10 @@
    "series": "The Podcast",
    "published": "2026-12-11T11:00:15Z",
    "duration_min": 45,
-   "views": 2033,
+   "views": 2041,
    "gpusa": false,
    "category": "podcast",
-   "rank": 37
+   "rank": 36
   },
   {
    "video_id": "lrYPMjeLX3k",
@@ -498,10 +485,10 @@
    "series": "(channel)",
    "published": "2026-12-17T20:00:09Z",
    "duration_min": 80,
-   "views": 1910,
+   "views": 1933,
    "gpusa": false,
    "category": "podcast",
-   "rank": 38
+   "rank": 37
   },
   {
    "video_id": "z929aqQK4yE",
@@ -511,10 +498,10 @@
    "series": "Your Golf Podcast",
    "published": "2026-12-16T06:30:39Z",
    "duration_min": 43,
-   "views": 1869,
+   "views": 1874,
    "gpusa": false,
    "category": "podcast",
-   "rank": 39
+   "rank": 38
   },
   {
    "video_id": "J_E22JTqUpk",
@@ -524,10 +511,10 @@
    "series": "Podcast",
    "published": "2026-12-07T19:00:23Z",
    "duration_min": 39,
-   "views": 1452,
+   "views": 1453,
    "gpusa": false,
    "category": "podcast",
-   "rank": 40
+   "rank": 39
   },
   {
    "video_id": "iE4uXZg4IIQ",
@@ -537,10 +524,10 @@
    "series": "Your Golf Podcast",
    "published": "2026-12-23T06:30:02Z",
    "duration_min": 57,
-   "views": 1369,
+   "views": 1380,
    "gpusa": false,
    "category": "podcast",
-   "rank": 41
+   "rank": 40
   },
   {
    "video_id": "HdfGGlbXmgQ",
@@ -550,10 +537,10 @@
    "series": "Wicked Smart Golf Podcast",
    "published": "2026-12-22T19:00:14Z",
    "duration_min": 48,
-   "views": 1334,
+   "views": 1350,
    "gpusa": false,
    "category": "podcast",
-   "rank": 42
+   "rank": 41
   },
   {
    "video_id": "KHOF42rT_Ww",
@@ -563,10 +550,10 @@
    "series": "(channel)",
    "published": "2026-12-03T20:00:24Z",
    "duration_min": 65,
-   "views": 1286,
+   "views": 1290,
    "gpusa": false,
    "category": "podcast",
-   "rank": 43
+   "rank": 42
   },
   {
    "video_id": "jv1IXahOGEw",
@@ -576,10 +563,10 @@
    "series": "BirDie Golf Club Podcast",
    "published": "2026-12-07T18:00:27Z",
    "duration_min": 46,
-   "views": 1243,
+   "views": 1258,
    "gpusa": false,
    "category": "podcast",
-   "rank": 44
+   "rank": 43
   },
   {
    "video_id": "3tr261-OJ7k",
@@ -589,10 +576,10 @@
    "series": "The Second Cut Podcast",
    "published": "2026-12-15T14:43:13Z",
    "duration_min": 73,
-   "views": 1219,
+   "views": 1225,
    "gpusa": false,
    "category": "podcast",
-   "rank": 45
+   "rank": 44
   },
   {
    "video_id": "2oZGZNcG0Qs",
@@ -605,7 +592,7 @@
    "views": 1211,
    "gpusa": false,
    "category": "podcast",
-   "rank": 46
+   "rank": 45
   },
   {
    "video_id": "ywbAcKx0gXI",
@@ -618,7 +605,7 @@
    "views": 1174,
    "gpusa": false,
    "category": "podcast",
-   "rank": 47
+   "rank": 46
   },
   {
    "video_id": "PK_qLi2cRaM",
@@ -628,10 +615,10 @@
    "series": "The Second Cut Podcast",
    "published": "2026-12-17T13:12:26Z",
    "duration_min": 44,
-   "views": 1115,
+   "views": 1120,
    "gpusa": false,
    "category": "podcast",
-   "rank": 48
+   "rank": 47
   },
   {
    "video_id": "IVFuthUyojg",
@@ -641,7 +628,20 @@
    "series": "FULL EPISODES",
    "published": "2026-12-21T11:58:14Z",
    "duration_min": 31,
-   "views": 940,
+   "views": 944,
+   "gpusa": false,
+   "category": "podcast",
+   "rank": 48
+  },
+  {
+   "video_id": "8pT8f0fCRzE",
+   "url": "https://www.youtube.com/watch?v=8pT8f0fCRzE",
+   "title": "How Takomo Is Changing The Price Of Golf Equipment",
+   "channel": "Your Golf NCG",
+   "series": "Your Golf Podcast",
+   "published": "2026-12-09T06:30:19Z",
+   "duration_min": 72,
+   "views": 927,
    "gpusa": false,
    "category": "podcast",
    "rank": 49
